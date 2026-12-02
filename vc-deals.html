@@ -227,7 +227,7 @@
             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             <span>SYSTEM ACTIVE</span>
           </span>
-          <span class="text-zinc-500" id="record-count-badge">501 Records Loaded</span>
+          <span class="text-zinc-500" id="record-count-badge">Loading Records...</span>
         </div>
       </div>
 
@@ -255,14 +255,14 @@
           </button>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
           <!-- Data Scope Mode -->
           <div>
             <label class="block font-mono text-xs text-zinc-400 mb-1.5">DATA SCOPE THRESHOLD</label>
             <select id="scope-select" onchange="applyFilters()" class="w-full bg-zinc-900 border border-zinc-700 text-zinc-200 rounded-lg px-3 py-2 text-xs font-mono focus:outline-none focus:border-emerald-500">
-              <option value="deals">Individual Deals (<= $500M) [Recommended]</option>
-              <option value="macro">Macro Market Reports (> $500M)</option>
-              <option value="all">All Records (Unfiltered)</option>
+              <option value="deals">Individual Deals (&lt;= $500M) [Recommended]</option>
+              <option value="macro">Mega Rounds (&gt; $500M)</option>
+              <option value="all">All Deals (Unfiltered)</option>
             </select>
           </div>
 
@@ -271,15 +271,14 @@
             <label class="block font-mono text-xs text-zinc-400 mb-1.5">FUNDING STAGE</label>
             <select id="stage-select" onchange="applyFilters()" class="w-full bg-zinc-900 border border-zinc-700 text-zinc-200 rounded-lg px-3 py-2 text-xs font-mono focus:outline-none focus:border-emerald-500">
               <option value="ALL">All Stages</option>
+              <option value="Pre-Seed">Pre-Seed</option>
               <option value="Seed">Seed</option>
               <option value="Series A">Series A</option>
               <option value="Series B">Series B</option>
               <option value="Series C">Series C</option>
               <option value="Series D">Series D</option>
               <option value="Growth">Growth</option>
-              <option value="Pre-Seed">Pre-Seed</option>
-              <option value="Venture">Venture</option>
-              <option value="Unknown">Unknown</option>
+              <option value="Venture - Unknown">Venture - Unknown</option>
             </select>
           </div>
 
@@ -288,13 +287,31 @@
             <label class="block font-mono text-xs text-zinc-400 mb-1.5">SECTOR FOCUS</label>
             <select id="sector-select" onchange="applyFilters()" class="w-full bg-zinc-900 border border-zinc-700 text-zinc-200 rounded-lg px-3 py-2 text-xs font-mono focus:outline-none focus:border-emerald-500">
               <option value="ALL">All Sectors</option>
-              <option value="KNOWN_ONLY">Known Sectors Only</option>
-              <option value="Sconosciuto (Tech)">Sconosciuto (Tech)</option>
-              <option value="AI / Compliance">AI / Compliance</option>
-              <option value="Defense Tech">Defense Tech</option>
-              <option value="Quantum Computing">Quantum Computing</option>
-              <option value="Industrial / Fire Protection">Industrial / Fire Protection</option>
-              <option value="Advertising Tech / AI Agents">Advertising Tech / AI Agents</option>
+              <option value="Artificial Intelligence">Artificial Intelligence</option>
+              <option value="Cybersecurity / Defense">Cybersecurity / Defense</option>
+              <option value="DeepTech / Robotics">DeepTech / Robotics</option>
+              <option value="SaaS / Enterprise Software">SaaS / Enterprise Software</option>
+              <option value="FinTech / InsurTech">FinTech / InsurTech</option>
+              <option value="Healthcare / Biotech">Healthcare / Biotech</option>
+              <option value="ClimateTech / Energy">ClimateTech / Energy</option>
+              <option value="SpaceTech / Aerospace">SpaceTech / Aerospace</option>
+              <option value="Mobility / Logistics">Mobility / Logistics</option>
+              <option value="Consumer / E-Commerce">Consumer / E-Commerce</option>
+              <option value="AgTech / FoodTech">AgTech / FoodTech</option>
+              <option value="PropTech / Real Estate">PropTech / Real Estate</option>
+              <option value="EdTech">EdTech</option>
+            </select>
+          </div>
+
+          <!-- Period Filter -->
+          <div>
+            <label class="block font-mono text-xs text-zinc-400 mb-1.5">TIME PERIOD</label>
+            <select id="period-select" onchange="applyFilters()" class="w-full bg-zinc-900 border border-zinc-700 text-zinc-200 rounded-lg px-3 py-2 text-xs font-mono focus:outline-none focus:border-emerald-500">
+              <option value="ALL">All Periods (2025–2026)</option>
+              <option value="2026-Q4">2026 Q4 (Oct–Dec)</option>
+              <option value="2026-Q3">2026 Q3 (Jul–Sep)</option>
+              <option value="2026-H1">2026 H1 (Jan–Jun)</option>
+              <option value="2025">2025 Full Year</option>
             </select>
           </div>
 
@@ -302,7 +319,7 @@
           <div>
             <label class="block font-mono text-xs text-zinc-400 mb-1.5">KEYWORD / STARTUP SEARCH</label>
             <div class="relative">
-              <input type="text" id="search-input" oninput="applyFilters()" placeholder="Search startup name..." class="w-full bg-zinc-900 border border-zinc-700 text-zinc-200 rounded-lg pl-8 pr-3 py-2 text-xs font-mono focus:outline-none focus:border-emerald-500">
+              <input type="text" id="search-input" oninput="applyFilters()" placeholder="Startup, country, investor..." class="w-full bg-zinc-900 border border-zinc-700 text-zinc-200 rounded-lg pl-8 pr-3 py-2 text-xs font-mono focus:outline-none focus:border-emerald-500">
               <i data-lucide="search" class="w-3.5 h-3.5 text-zinc-500 absolute left-2.5 top-2.5"></i>
             </div>
           </div>
@@ -630,7 +647,7 @@
 
           <div class="bg-zinc-900/90 p-3 rounded-lg border border-zinc-800">
             <span class="text-zinc-500 block mb-1">SECTOR</span>
-            <span class="text-zinc-200" id="modal-sector">Sconosciuto</span>
+            <span class="text-zinc-200" id="modal-sector">Unknown</span>
           </div>
 
           <div class="bg-zinc-900/90 p-3 rounded-lg border border-zinc-800">
@@ -680,63 +697,87 @@
       let leafletMap = null;
       let mapMarkersLayer = null;
 
-      // Global Tech Hubs Coordinates Registry
-      const TECH_HUBS = [
+      // Country -> Tech Hubs Coordinates Registry
+      const COUNTRY_HUBS = {
+        "United States": [
+          { name: "San Francisco, CA, USA", lat: 37.7749, lng: -122.4194 },
+          { name: "New York, NY, USA", lat: 40.7128, lng: -74.0060 },
+          { name: "Boston, MA, USA", lat: 42.3601, lng: -71.0589 },
+          { name: "Austin, TX, USA", lat: 30.2672, lng: -97.7431 },
+          { name: "Seattle, WA, USA", lat: 47.6062, lng: -122.3321 },
+          { name: "Los Angeles, CA, USA", lat: 34.0522, lng: -118.2437 }
+        ],
+        "United Kingdom": [{ name: "London, UK", lat: 51.5074, lng: -0.1278 }, { name: "Cambridge, UK", lat: 52.2053, lng: 0.1218 }],
+        "Italy": [{ name: "Milan, Italy", lat: 45.4642, lng: 9.1900 }, { name: "Rome, Italy", lat: 41.9028, lng: 12.4964 }, { name: "Turin, Italy", lat: 45.0703, lng: 7.6869 }],
+        "Germany": [{ name: "Berlin, Germany", lat: 52.5200, lng: 13.4050 }, { name: "Munich, Germany", lat: 48.1351, lng: 11.5820 }],
+        "France": [{ name: "Paris, France", lat: 48.8566, lng: 2.3522 }],
+        "Spain": [{ name: "Madrid, Spain", lat: 40.4168, lng: -3.7038 }, { name: "Barcelona, Spain", lat: 41.3874, lng: 2.1686 }],
+        "Israel": [{ name: "Tel Aviv, Israel", lat: 32.0853, lng: 34.7818 }],
+        "India": [{ name: "Bengaluru, India", lat: 12.9716, lng: 77.5946 }, { name: "Mumbai, India", lat: 19.0760, lng: 72.8777 }],
+        "Sweden": [{ name: "Stockholm, Sweden", lat: 59.3293, lng: 18.0686 }],
+        "Switzerland": [{ name: "Zurich, Switzerland", lat: 47.3769, lng: 8.5417 }, { name: "Lausanne, Switzerland", lat: 46.5197, lng: 6.6323 }],
+        "Netherlands": [{ name: "Amsterdam, Netherlands", lat: 52.3676, lng: 4.9041 }],
+        "Canada": [{ name: "Toronto, Canada", lat: 43.6532, lng: -79.3832 }, { name: "Vancouver, Canada", lat: 49.2827, lng: -123.1207 }],
+        "Australia": [{ name: "Sydney, Australia", lat: -33.8688, lng: 151.2093 }, { name: "Melbourne, Australia", lat: -37.8136, lng: 144.9631 }],
+        "Singapore": [{ name: "Singapore", lat: 1.3521, lng: 103.8198 }],
+        "South Korea": [{ name: "Seoul, South Korea", lat: 37.5665, lng: 126.9780 }],
+        "Japan": [{ name: "Tokyo, Japan", lat: 35.6762, lng: 139.6503 }],
+        "China": [{ name: "Beijing, China", lat: 39.9042, lng: 116.4074 }, { name: "Shenzhen, China", lat: 22.5431, lng: 114.0579 }],
+        "Saudi Arabia": [{ name: "Riyadh, Saudi Arabia", lat: 24.7136, lng: 46.6753 }],
+        "United Arab Emirates": [{ name: "Dubai, UAE", lat: 25.2048, lng: 55.2708 }, { name: "Abu Dhabi, UAE", lat: 24.4539, lng: 54.3773 }],
+        "Finland": [{ name: "Helsinki, Finland", lat: 60.1699, lng: 24.9384 }],
+        "Denmark": [{ name: "Copenhagen, Denmark", lat: 55.6761, lng: 12.5683 }],
+        "Norway": [{ name: "Oslo, Norway", lat: 59.9139, lng: 10.7522 }],
+        "Belgium": [{ name: "Brussels, Belgium", lat: 50.8503, lng: 4.3517 }],
+        "Austria": [{ name: "Vienna, Austria", lat: 48.2082, lng: 16.3738 }],
+        "Ireland": [{ name: "Dublin, Ireland", lat: 53.3498, lng: -6.2603 }],
+        "Poland": [{ name: "Warsaw, Poland", lat: 52.2297, lng: 21.0122 }],
+        "Slovenia": [{ name: "Ljubljana, Slovenia", lat: 46.0569, lng: 14.5058 }],
+        "Estonia": [{ name: "Tallinn, Estonia", lat: 59.4370, lng: 24.7536 }],
+        "Portugal": [{ name: "Lisbon, Portugal", lat: 38.7223, lng: -9.1393 }],
+        "Croatia": [{ name: "Zagreb, Croatia", lat: 45.8150, lng: 15.9819 }],
+        "Iceland": [{ name: "Reykjavik, Iceland", lat: 64.1466, lng: -21.9426 }],
+        "Brazil": [{ name: "Sao Paulo, Brazil", lat: -23.5505, lng: -46.6333 }],
+        "Mexico": [{ name: "Mexico City, Mexico", lat: 19.4326, lng: -99.1332 }],
+        "Colombia": [{ name: "Bogota, Colombia", lat: 4.7110, lng: -74.0721 }],
+        "Venezuela": [{ name: "Caracas, Venezuela", lat: 10.4806, lng: -66.9036 }],
+        "Argentina": [{ name: "Buenos Aires, Argentina", lat: -34.6037, lng: -58.3816 }],
+        "Chile": [{ name: "Santiago, Chile", lat: -33.4489, lng: -70.6693 }],
+        "Nigeria": [{ name: "Lagos, Nigeria", lat: 6.5244, lng: 3.3792 }],
+        "Kenya": [{ name: "Nairobi, Kenya", lat: -1.2921, lng: 36.8219 }],
+        "Egypt": [{ name: "Cairo, Egypt", lat: 30.0444, lng: 31.2357 }],
+        "South Africa": [{ name: "Cape Town, South Africa", lat: -33.9249, lng: 18.4241 }]
+      };
+      const FALLBACK_HUBS = [
         { name: "San Francisco, CA, USA", lat: 37.7749, lng: -122.4194 },
-        { name: "Silicon Valley, CA, USA", lat: 37.3875, lng: -122.0575 },
         { name: "New York, NY, USA", lat: 40.7128, lng: -74.0060 },
-        { name: "Boston, MA, USA", lat: 42.3601, lng: -71.0589 },
-        { name: "Austin, TX, USA", lat: 30.2672, lng: -97.7431 },
-        { name: "Seattle, WA, USA", lat: 47.6062, lng: -122.3321 },
-        { name: "Los Angeles, CA, USA", lat: 34.0522, lng: -118.2437 },
-        { name: "Champaign, IL, USA", lat: 40.1164, lng: -88.2434 },
         { name: "London, UK", lat: 51.5074, lng: -0.1278 },
-        { name: "Paris, France", lat: 48.8566, lng: 2.3522 },
         { name: "Berlin, Germany", lat: 52.5200, lng: 13.4050 },
-        { name: "Stockholm, Sweden", lat: 59.3293, lng: 18.0686 },
-        { name: "Tel Aviv, Israel", lat: 32.0853, lng: 34.7818 },
-        { name: "Singapore", lat: 1.3521, lng: 103.8198 },
-        { name: "Tokyo, Japan", lat: 35.6762, lng: 139.6503 },
-        { name: "Bangalore, India", lat: 12.9716, lng: 77.5946 },
-        { name: "Sydney, Australia", lat: -33.8688, lng: 151.2093 },
-        { name: "Toronto, Canada", lat: 43.6532, lng: -79.3832 },
-        { name: "Nairobi, Kenya", lat: -1.2921, lng: 36.8219 },
-        { name: "Lagos, Nigeria", lat: 6.5244, lng: 3.3792 },
-        { name: "Cairo, Egypt", lat: 30.0444, lng: 31.2357 },
-        { name: "Sao Paulo, Brazil", lat: -23.5505, lng: -46.6333 }
+        { name: "Paris, France", lat: 48.8566, lng: 2.3522 },
+        { name: "Milan, Italy", lat: 45.4642, lng: 9.1900 }
       ];
 
       function getDealCoordinates(item, idx) {
         const name = item.startup?.name || '';
-        const nat = item.startup?.nationality || '';
-        const url = item.source_url || '';
-        const text = `${name} ${nat} ${url}`.toLowerCase();
+        const nat = item.startup?.nationality || 'Unknown';
 
-        // 1. Explicit / Extracted Matches
-        if (text.includes('champaign')) return { name: "Champaign, IL, USA", lat: 40.1164, lng: -88.2434 };
-        if (text.includes('san francisco') || text.includes('sf')) return { name: "San Francisco, CA, USA", lat: 37.7749, lng: -122.4194 };
-        if (text.includes('new york') || text.includes('nyc')) return { name: "New York, NY, USA", lat: 40.7128, lng: -74.0060 };
-        if (text.includes('singapore')) return { name: "Singapore", lat: 1.3521, lng: 103.8198 };
-        if (text.includes('africa') || text.includes('egypt') || text.includes('fincart')) return { name: "Nairobi / Africa Hub", lat: -1.2921, lng: 36.8219 };
-        if (text.includes('london') || text.includes('uk')) return { name: "London, UK", lat: 51.5074, lng: -0.1278 };
-        if (text.includes('japan') || text.includes('tokyo')) return { name: "Tokyo, Japan", lat: 35.6762, lng: 139.6503 };
-
-        // 2. Deterministic Hash Mapping for remaining records with jitter
         let hash = 0;
-        const str = `${name}_${idx}`;
+        const str = `${name}_${nat}_${idx}`;
         for (let i = 0; i < str.length; i++) {
           hash = (hash << 5) - hash + str.charCodeAt(i);
           hash |= 0;
         }
         const posHash = Math.abs(hash);
-        const hub = TECH_HUBS[posHash % TECH_HUBS.length];
 
-        // Apply slight jitter (+/- 0.04 deg) so dots don't exactly overlap
-        const jitterLat = ((posHash % 80) - 40) / 1000.0;
-        const jitterLng = (((posHash / 80) % 80) - 40) / 1000.0;
+        const hubs = COUNTRY_HUBS[nat] || FALLBACK_HUBS;
+        const hub = hubs[posHash % hubs.length];
+
+        // Subtle deterministic jitter (+/- 0.08 deg) so dots in the same city remain individually clickable
+        const jitterLat = ((posHash % 160) - 80) / 1000.0;
+        const jitterLng = ((Math.floor(posHash / 160) % 160) - 80) / 1000.0;
 
         return {
-          name: hub.name,
+          name: nat !== 'Unknown' ? hub.name : 'Global / Undisclosed HQ',
           lat: hub.lat + jitterLat,
           lng: hub.lng + jitterLng
         };
@@ -775,7 +816,7 @@
           const round = item.deal_details?.round_type || 'Unknown';
           const amt = item.deal_details?.raised_amount_millions || 0;
           const name = item.startup?.name || 'Startup';
-          const sector = item.startup?.sector || 'Sconosciuto';
+          const sector = item.startup?.sector || 'Unknown';
           const date = item.deal_details?.date || '-';
           const source = item.source_url || '#';
 
@@ -856,15 +897,16 @@
 
       // Round Colors Map
       const STAGE_COLORS = {
-        'Seed': '#10b981',       // Emerald
-        'Series A': '#3b82f6',   // Blue
-        'Series B': '#8b5cf6',   // Purple
-        'Series C': '#f59e0b',   // Amber
-        'Series D': '#ec4899',   // Pink
-        'Growth': '#06b6d4',     // Cyan
-        'Pre-Seed': '#84cc16',   // Lime
-        'Venture': '#14b8a6',    // Teal
-        'Unknown': '#64748b'     // Slate
+        'Pre-Seed': '#84cc16',          // Lime
+        'Seed': '#10b981',              // Emerald
+        'Series A': '#3b82f6',          // Blue
+        'Series B': '#8b5cf6',          // Purple
+        'Series C': '#f59e0b',          // Amber
+        'Series D': '#ec4899',          // Pink
+        'Growth': '#06b6d4',            // Cyan
+        'Venture - Unknown': '#64748b', // Slate
+        'Venture': '#14b8a6',           // Teal
+        'Unknown': '#64748b'            // Slate
       };
 
       // Initialization on DOM Load
@@ -899,13 +941,17 @@
         const scope = document.getElementById('scope-select').value;
         const stage = document.getElementById('stage-select').value;
         const sector = document.getElementById('sector-select').value;
+        const periodSel = document.getElementById('period-select') ? document.getElementById('period-select').value : 'ALL';
         const search = document.getElementById('search-input').value.toLowerCase().trim();
 
         filteredDeals = allDeals.filter(d => {
           const amt = d.deal_details?.raised_amount_millions || 0;
-          const stg = d.deal_details?.round_type || 'Unknown';
-          const sec = d.startup?.sector || 'Sconosciuto';
+          const stg = d.deal_details?.round_type || 'Venture - Unknown';
+          const sec = d.startup?.sector || 'Unknown';
+          const nat = (d.startup?.nationality || '').toLowerCase();
           const name = (d.startup?.name || '').toLowerCase();
+          const ym = (d.deal_details?.period || (d.deal_details?.date || '').slice(0, 7));
+          const invs = (d.investors || []).map(i => (i.fund_name || '').toLowerCase()).join(' ');
 
           // 1. Data Scope Filter
           if (scope === 'deals' && amt > 500) return false;
@@ -915,11 +961,16 @@
           if (stage !== 'ALL' && stg !== stage) return false;
 
           // 3. Sector Filter
-          if (sector === 'KNOWN_ONLY' && sec === 'Sconosciuto') return false;
-          if (sector !== 'ALL' && sector !== 'KNOWN_ONLY' && sec !== sector) return false;
+          if (sector !== 'ALL' && sec !== sector) return false;
 
-          // 4. Search Filter
-          if (search && !name.includes(search) && !sec.toLowerCase().includes(search) && !stg.toLowerCase().includes(search)) {
+          // 4. Period Filter
+          if (periodSel === '2026-Q4' && (ym < '2026-10' || ym > '2026-12')) return false;
+          if (periodSel === '2026-Q3' && (ym < '2026-07' || ym > '2026-09')) return false;
+          if (periodSel === '2026-H1' && (ym < '2026-01' || ym > '2026-06')) return false;
+          if (periodSel === '2025' && !ym.startsWith('2025')) return false;
+
+          // 5. Search Filter
+          if (search && !name.includes(search) && !sec.toLowerCase().includes(search) && !stg.toLowerCase().includes(search) && !nat.includes(search) && !invs.includes(search)) {
             return false;
           }
 
@@ -942,6 +993,7 @@
         document.getElementById('scope-select').value = 'deals';
         document.getElementById('stage-select').value = 'ALL';
         document.getElementById('sector-select').value = 'ALL';
+        if (document.getElementById('period-select')) document.getElementById('period-select').value = 'ALL';
         document.getElementById('search-input').value = '';
         applyFilters();
       }
@@ -1212,11 +1264,11 @@
         // 5. Sector Spotlight (Horizontal Bar)
         const sectorMap = {};
         filteredDeals.forEach(d => {
-          const sec = d.startup?.sector || 'Sconosciuto';
+          const sec = d.startup?.sector || 'Unknown';
           sectorMap[sec] = (sectorMap[sec] || 0) + 1;
         });
 
-        const sortedSectors = Object.keys(sectorMap).sort((a,b) => sectorMap[b] - sectorMap[a]).slice(0, 8);
+        const sortedSectors = Object.keys(sectorMap).sort((a,b) => sectorMap[b] - sectorMap[a]).slice(0, 10);
         if (chartSectorBar) chartSectorBar.destroy();
         const ctxSector = document.getElementById('chart-sector-bar').getContext('2d');
         chartSectorBar = new Chart(ctxSector, {
@@ -1242,11 +1294,11 @@
           }
         });
 
-        // 6. Timeline Momentum Line Chart
+        // 6. Timeline Momentum Line Chart (Aggregated by Monthly Period YYYY-MM)
         const dateMap = {};
         filteredDeals.forEach(d => {
-          const dt = d.deal_details?.date || '2025/2026';
-          dateMap[dt] = (dateMap[dt] || 0) + 1;
+          const dt = d.deal_details?.period || (d.deal_details?.date || '').slice(0, 7);
+          if (dt) dateMap[dt] = (dateMap[dt] || 0) + 1;
         });
 
         const sortedDates = Object.keys(dateMap).sort();
@@ -1301,10 +1353,10 @@
 
         pageItems.forEach((item, index) => {
           const globalIdx = startIndex + index;
-          const name = item.startup?.name || 'Sconosciuto';
-          const round = item.deal_details?.round_type || 'Unknown';
+          const name = item.startup?.name || 'Unknown';
+          const round = item.deal_details?.round_type || 'Venture - Unknown';
           const amt = item.deal_details?.raised_amount_millions || 0;
-          const sector = item.startup?.sector || 'Sconosciuto';
+          const sector = item.startup?.sector || 'Unknown';
           const date = item.deal_details?.date || '-';
           const source = item.source_url || '#';
 
@@ -1384,7 +1436,7 @@
         document.getElementById('modal-title').innerText = item.startup?.name || 'Transaction Details';
         document.getElementById('modal-round').innerText = item.deal_details?.round_type || 'Unknown';
         document.getElementById('modal-amount').innerText = `$${(item.deal_details?.raised_amount_millions || 0).toFixed(1)} Million`;
-        document.getElementById('modal-sector').innerText = item.startup?.sector || 'Sconosciuto';
+        document.getElementById('modal-sector').innerText = item.startup?.sector || 'Unknown';
         document.getElementById('modal-date').innerText = item.deal_details?.date || '-';
 
         document.getElementById('modal-json').innerText = JSON.stringify(item, null, 2);
