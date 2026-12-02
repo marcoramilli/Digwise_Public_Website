@@ -1,6 +1,58 @@
 [
   {
     "startup": {
+      "name": "Re-Leased",
+      "nationality": "New Zealand",
+      "sector": "PropTech / Real Estate",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Tom Wallace",
+      "founder_or_ceo_nationality": "New Zealand"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 120.0,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "FTV Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://inforcapital.com/news/kiwi-proptech-re-leased-raises-record-a183-million-series-c/"
+  },
+  {
+    "startup": {
+      "name": "Outset",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Aaron Cannon",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 80.0,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Scale Venture Partners",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://briev.ai/story/ai-startup-outset-secures-80-million-series-c-at-7c5d1520"
+  },
+  {
+    "startup": {
       "name": "Ora",
       "nationality": "Israel",
       "sector": "Artificial Intelligence",
@@ -24,6 +76,266 @@
       }
     ],
     "source_url": "https://www.inc.com/startup"
+  },
+  {
+    "startup": {
+      "name": "Ocean Atomics",
+      "nationality": "United States",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 75.0,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://mezha.net/eng/news/mezha-5e6f437d4d3878b3d3563332_exclusive-_marine_nuclear"
+  },
+  {
+    "startup": {
+      "name": "LionVolt",
+      "nationality": "Netherlands",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 33.48,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Innovation Industries",
+        "fund_nationality": "Netherlands",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://tech.eu/2026/12/02/lionvolt-raises-eur31m-to-drive-european-battery-innovation-and-manufacturing"
+  },
+  {
+    "startup": {
+      "name": "Gaiia",
+      "nationality": "Canada",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 22.5,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "JMI Equity",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://bytebrief.ai/article/b96fd08d3eb219e94c61592336b80ba6c9ac9bac85b214313612a84e16a5bc11"
+  },
+  {
+    "startup": {
+      "name": "Thermosphr",
+      "nationality": "Germany",
+      "sector": "PropTech / Real Estate",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 9.72,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/berlin-based-thermosphr-raises-e9-million-to-put-commercial-buildings-energy-management-on-autopilot"
+  },
+  {
+    "startup": {
+      "name": "Baaz",
+      "nationality": "India",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Anubhav Sharma",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 5.0,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "BIG Capital",
+        "fund_nationality": "Singapore",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216"
+  },
+  {
+    "startup": {
+      "name": "Re-Twin Energy",
+      "nationality": "United Kingdom",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 4.86,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "EnBW New Ventures",
+        "fund_nationality": "Germany",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://startuprise.co.uk/re-twin-energy-raises-e4-5mn"
+  },
+  {
+    "startup": {
+      "name": "Agentwork",
+      "nationality": "Denmark",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "David Kofoed Wind",
+      "founder_or_ceo_nationality": "Denmark"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 4.43,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Maki.vc",
+        "fund_nationality": "Finland",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://oresundstartups.com/peergrade-and-eduflow-founders-raise-e4-1m-for-agentwork-building-a-european-company-brain/"
+  },
+  {
+    "startup": {
+      "name": "Initiativ",
+      "nationality": "France",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Isaure Courcenet",
+      "founder_or_ceo_nationality": "France"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 4.32,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "ISAI",
+        "fund_nationality": "France",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://tech.eu/2026/12/02/french-eu-carbon-trading-fintech-initiativ-raises-eur4m"
+  },
+  {
+    "startup": {
+      "name": "Raison",
+      "nationality": "France",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Thomas Sartori",
+      "founder_or_ceo_nationality": "France"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 2.16,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "360 Capital",
+        "fund_nationality": "France",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value"
+  },
+  {
+    "startup": {
+      "name": "Khal",
+      "nationality": "Brazil",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Antonio Gouvea",
+      "founder_or_ceo_nationality": "Brazil"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 1.8,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Big Bets",
+        "fund_nationality": "Brazil",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.thesaasnews.com/news/khal-raises-1-8m-seed/"
   },
   {
     "startup": {
@@ -102,6 +414,32 @@
       }
     ],
     "source_url": "https://techstartups.com/2026/12/01/construction-robotics-startup-terrafirma-raises-290m-at-2-9b-valuation-to-build-the-worlds-largest-robotic-construction-fleet/"
+  },
+  {
+    "startup": {
+      "name": "Eon",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Ofir Ehrlich",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Growth",
+      "raised_amount_millions": 250.0,
+      "date": "2026-12-01",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Georgian",
+        "fund_nationality": "Canada",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
   },
   {
     "startup": {
@@ -235,6 +573,32 @@
   },
   {
     "startup": {
+      "name": "Reonic",
+      "nationality": "Germany",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Tristan Menzinger",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 43.2,
+      "date": "2026-12-01",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Lazard Elaia Capital",
+        "fund_nationality": "France",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.thesaasnews.com/news/reonic-raises-40m-series-b/"
+  },
+  {
+    "startup": {
       "name": "Sunrise Robotics",
       "nationality": "Slovenia",
       "sector": "DeepTech / Robotics",
@@ -310,6 +674,32 @@
       }
     ],
     "source_url": "https://dealroom.co/news/177500-refeyn-raises-32m-series-c-to-push-mass-photometry-into-biomanufacturing/"
+  },
+  {
+    "startup": {
+      "name": "Soket AI",
+      "nationality": "India",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Abhishek Upperwal",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 27.0,
+      "date": "2026-12-01",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "IndiaAI Mission",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725"
   },
   {
     "startup": {
@@ -417,6 +807,32 @@
   },
   {
     "startup": {
+      "name": "Pure",
+      "nationality": "United States",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 12.5,
+      "date": "2026-12-01",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Andreessen Horowitz",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.trysignalbase.com/news/funding/pure-raises-12-5m-series-a-round"
+  },
+  {
+    "startup": {
       "name": "Vuon",
       "nationality": "United States",
       "sector": "Artificial Intelligence",
@@ -466,6 +882,32 @@
       }
     ],
     "source_url": "https://www.thesaasnews.com/news/rival-raises-10m-seed/"
+  },
+  {
+    "startup": {
+      "name": "FoodMarble",
+      "nationality": "Ireland",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Aonghus Shortt",
+      "founder_or_ceo_nationality": "Ireland"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 8.9,
+      "date": "2026-12-01",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
   },
   {
     "startup": {
