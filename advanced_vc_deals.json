@@ -1,6 +1,162 @@
 [
   {
     "startup": {
+      "name": "Aikido Security",
+      "nationality": "Belgium",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 370.0,
+      "date": "2026-12-04",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "PSG Equity",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://finance.biggo.com/news/3a98536a-ef7b-4d39-b9c4-6d9bb5f89e95"
+  },
+  {
+    "startup": {
+      "name": "Pangram",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Max Spero",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 50.0,
+      "date": "2026-12-04",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Andreessen Horowitz",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://digg.com/ai/k4hkbwyq"
+  },
+  {
+    "startup": {
+      "name": "Simplismart",
+      "nationality": "India",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 42.0,
+      "date": "2026-12-04",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Peak XV",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.newsbytesapp.com/news/business/simplismart-raises-42-million-series-c-valuation-hits-243m/tldr"
+  },
+  {
+    "startup": {
+      "name": "Traysar",
+      "nationality": "United States",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Yadin Soffer",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 25.0,
+      "date": "2026-12-04",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://economictimes.indiatimes.com/world/business/this-startup-raised-25-million-to-build-robots-for-underground-warfare-the-catch-it-admits-it-has-absolutely-no-sales-team-yet/articleshow/136433748.cms?from=mdr"
+  },
+  {
+    "startup": {
+      "name": "Baseten",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 3000.0,
+      "date": "2026-12-03",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Sands Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://cryptobriefing.com/baseten-raises-3-billion-ai-inference/"
+  },
+  {
+    "startup": {
+      "name": "Cognition",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 3000.0,
+      "date": "2026-12-03",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Avenir",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+  },
+  {
+    "startup": {
       "name": "Discovery Loop",
       "nationality": "United States",
       "sector": "Artificial Intelligence",
@@ -53,6 +209,32 @@
   },
   {
     "startup": {
+      "name": "Hiverge",
+      "nationality": "United Kingdom",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Alhussein Fawzi",
+      "founder_or_ceo_nationality": "United Kingdom"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 40.0,
+      "date": "2026-12-03",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Plural",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge"
+  },
+  {
+    "startup": {
       "name": "FarMart",
       "nationality": "India",
       "sector": "AgTech / FoodTech",
@@ -76,6 +258,58 @@
       }
     ],
     "source_url": "https://www.business-standard.com/companies/start-ups/farmart-raises-35-million-months-after-turning-ebitda-profitable-126120200810_1.html"
+  },
+  {
+    "startup": {
+      "name": "Suprema",
+      "nationality": "Italy",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 27.0,
+      "date": "2026-12-03",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Vsquared Ventures",
+        "fund_nationality": "Germany",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/italys-suprema-raises-e25-million-to-scale-production-of-superconducting-tape-critical-to-fusion-energy-power-grids-and-ai-data-centres/"
+  },
+  {
+    "startup": {
+      "name": "Askel Healthcare",
+      "nationality": "Finland",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Virpi Muhonen",
+      "founder_or_ceo_nationality": "Finland"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 10.8,
+      "date": "2026-12-03",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "European Innovation Council Fund",
+        "fund_nationality": "Belgium",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/female-led-finnish-medtech-askel-healthcare-raises-e10-million-to-advance-biodegradable-knee-cartilage-repair-implant/"
   },
   {
     "startup": {
@@ -105,6 +339,58 @@
   },
   {
     "startup": {
+      "name": "Resolvd",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 7.0,
+      "date": "2026-12-03",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Flare Capital Partners",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://wisevoter.com/world/us/ny/new-york-city/2026/12/03/nyc-ai-startup-raises-7m-hospital-savings"
+  },
+  {
+    "startup": {
+      "name": "MetaMob Studios",
+      "nationality": "India",
+      "sector": "Consumer / E-Commerce",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Saikat Mondal",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 5.7,
+      "date": "2026-12-03",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "MIXI Global Investments",
+        "fund_nationality": "Japan",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://happenrecently.com/metamob-studios-seed-funding-5-7-million-mixi-global/"
+  },
+  {
+    "startup": {
       "name": "OS BENEFiTS",
       "nationality": "United States",
       "sector": "FinTech / InsurTech",
@@ -128,6 +414,58 @@
       }
     ],
     "source_url": "https://medcitynews.com/2026/12/startup-raises-3-3m-to-expand-access-to-health-benefits-for-hospitality-workers/"
+  },
+  {
+    "startup": {
+      "name": "Assuric",
+      "nationality": "United Kingdom",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Paul Jewell",
+      "founder_or_ceo_nationality": "United Kingdom"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 2.47,
+      "date": "2026-12-03",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Eka Ventures",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://headstart.news/articles/e09d8a0b78bc7e6713947fa40d411d2e"
+  },
+  {
+    "startup": {
+      "name": "Gemell",
+      "nationality": "Ireland",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Adam Hankin",
+      "founder_or_ceo_nationality": "Ireland"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 1.4,
+      "date": "2026-12-03",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Wake Up Capital",
+        "fund_nationality": "Ireland",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.thesaasnews.com/news/gemell-raises-1-3m-pre-seed/"
   },
   {
     "startup": {
@@ -336,6 +674,32 @@
       }
     ],
     "source_url": "https://bytebrief.ai/article/b96fd08d3eb219e94c61592336b80ba6c9ac9bac85b214313612a84e16a5bc11"
+  },
+  {
+    "startup": {
+      "name": "Chowdeck",
+      "nationality": "Nigeria",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 21.0,
+      "date": "2026-12-02",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Novastar Ventures",
+        "fund_nationality": "Kenya",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.thesaasnews.com/news/chowdeck-raises-21m-series-b/"
   },
   {
     "startup": {
