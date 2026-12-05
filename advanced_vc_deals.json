@@ -1,6 +1,84 @@
 [
   {
     "startup": {
+      "name": "Covenant",
+      "nationality": "United States",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Michael Kaufman",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 500.0,
+      "date": "2026-12-05",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Andreessen Horowitz",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2026-12-4-covenant-raises-500m-series-c-at-4b-valuation-to-deliver-anthem-its-deep-precision-strike-system-by-the-thousands"
+  },
+  {
+    "startup": {
+      "name": "TerraWave Energy",
+      "nationality": "Israel",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 22.0,
+      "date": "2026-12-05",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.ynetnews.com/business/article/by7uhxexqx"
+  },
+  {
+    "startup": {
+      "name": "Oxford Medical Products",
+      "nationality": "United Kingdom",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 18.5,
+      "date": "2026-12-05",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Adjuvo",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.vestbee.com/insights/articles/oxford-medical-products-lands-18-5-m"
+  },
+  {
+    "startup": {
       "name": "Aikido Security",
       "nationality": "Belgium",
       "sector": "Cybersecurity / Defense",
@@ -24,6 +102,32 @@
       }
     ],
     "source_url": "https://finance.biggo.com/news/3a98536a-ef7b-4d39-b9c4-6d9bb5f89e95"
+  },
+  {
+    "startup": {
+      "name": "Imvision Innovation",
+      "nationality": "China",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 150.0,
+      "date": "2026-12-04",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Chengtong Reform Investment Fund",
+        "fund_nationality": "China",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.techloy.com/week-49-2026-asia-startup-funding/"
   },
   {
     "startup": {
@@ -102,6 +206,84 @@
       }
     ],
     "source_url": "https://economictimes.indiatimes.com/world/business/this-startup-raised-25-million-to-build-robots-for-underground-warfare-the-catch-it-admits-it-has-absolutely-no-sales-team-yet/articleshow/136433748.cms?from=mdr"
+  },
+  {
+    "startup": {
+      "name": "Trexity",
+      "nationality": "Canada",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 15.0,
+      "date": "2026-12-04",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://financialpost.com/technology/ottawa-delivery-startup-trexity-raises-15-million/"
+  },
+  {
+    "startup": {
+      "name": "Magic Inc",
+      "nationality": "India",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Gaurav Munjal",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 11.0,
+      "date": "2026-12-04",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Peak XV Partners",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://happenrecently.com/magic-inc-gaurav-munjal-11-million-peak-xv-consumer-ai/"
+  },
+  {
+    "startup": {
+      "name": "Talenteo",
+      "nationality": "Algeria",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Louai Djaffer",
+      "founder_or_ceo_nationality": "Algeria"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 0.5,
+      "date": "2026-12-04",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "216 Capital",
+        "fund_nationality": "Tunisia",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://weetracker.com/2026/12/04/talenteo-raises-seed-funding-over-1-million/"
   },
   {
     "startup": {
@@ -258,6 +440,32 @@
       }
     ],
     "source_url": "https://www.business-standard.com/companies/start-ups/farmart-raises-35-million-months-after-turning-ebitda-profitable-126120200810_1.html"
+  },
+  {
+    "startup": {
+      "name": "Roger Healthcare",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Yunus Ansari",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 30.0,
+      "date": "2026-12-03",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "M13",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.thesaasnews.com/news/roger-healthcare-raises-30m-series-a/"
   },
   {
     "startup": {
