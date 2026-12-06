@@ -1,6 +1,32 @@
 [
   {
     "startup": {
+      "name": "Matters.ai",
+      "nationality": "Unknown",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 12.0,
+      "date": "2026-12-06",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.moneycontrol.com/news/technology-startups"
+  },
+  {
+    "startup": {
       "name": "Covenant",
       "nationality": "United States",
       "sector": "Cybersecurity / Defense",
@@ -258,6 +284,58 @@
       }
     ],
     "source_url": "https://happenrecently.com/magic-inc-gaurav-munjal-11-million-peak-xv-consumer-ai/"
+  },
+  {
+    "startup": {
+      "name": "InSpace",
+      "nationality": "Netherlands",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Martijn Apeldoorn",
+      "founder_or_ceo_nationality": "Netherlands"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 8.1,
+      "date": "2026-12-04",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "ALLSAFE Group",
+        "fund_nationality": "Netherlands",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/dutch-startup-inspace-raises-e7-5-million-to-automate-seo-and-geo-in-the-age-of-ai-search/"
+  },
+  {
+    "startup": {
+      "name": "Bionomic",
+      "nationality": "Netherlands",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Diederik Mud",
+      "founder_or_ceo_nationality": "Netherlands"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 2.05,
+      "date": "2026-12-04",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Biotech Booster",
+        "fund_nationality": "Netherlands",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/bionomic-lands-e1-9-million-to-scale-biological-alternatives-to-chemical-fungicides/"
   },
   {
     "startup": {
