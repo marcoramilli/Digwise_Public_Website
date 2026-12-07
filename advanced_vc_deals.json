@@ -1,6 +1,58 @@
 [
   {
     "startup": {
+      "name": "Antidote Health",
+      "nationality": "Israel",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 200.0,
+      "date": "2026-12-07",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Flint Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-917308"
+  },
+  {
+    "startup": {
+      "name": "Trackk",
+      "nationality": "India",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Vedant Gupte",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 8.0,
+      "date": "2026-12-07",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Z47",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://entrackr.com/news/z47-leads-8-mn-series-a-round-in-investment-platformtrackk-12871924"
+  },
+  {
+    "startup": {
       "name": "Matters.ai",
       "nationality": "Unknown",
       "sector": "Cybersecurity / Defense",
@@ -24,6 +76,32 @@
       }
     ],
     "source_url": "https://www.moneycontrol.com/news/technology-startups"
+  },
+  {
+    "startup": {
+      "name": "Batera",
+      "nationality": "Chile",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Cristián Arnolds",
+      "founder_or_ceo_nationality": "Chile"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 1.1,
+      "date": "2026-12-06",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Taram Capital",
+        "fund_nationality": "Chile",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://ventureburn.com/batera-raises-1-1m-seed/"
   },
   {
     "startup": {
