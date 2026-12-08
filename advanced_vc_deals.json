@@ -1,6 +1,292 @@
 [
   {
     "startup": {
+      "name": "Higgsfield",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Alex Mashrabov",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 400.0,
+      "date": "2026-12-08",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "DST Global",
+        "fund_nationality": "United Arab Emirates",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation"
+  },
+  {
+    "startup": {
+      "name": "Cymbiotika",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 50.0,
+      "date": "2026-12-08",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Cambridge Companies SPG",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.memesita.com/cymbiotika-raises-50m-series-a-at-roughly-75m-total-funding-to-scale-globally/"
+  },
+  {
+    "startup": {
+      "name": "Sarwa",
+      "nationality": "United Arab Emirates",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Mark Chahwan",
+      "founder_or_ceo_nationality": "United Arab Emirates"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 40.0,
+      "date": "2026-12-08",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Portage",
+        "fund_nationality": "Canada",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.fintechfutures.com/venture-capital-funding/sarwa-secures-40m-series-c"
+  },
+  {
+    "startup": {
+      "name": "Arondite",
+      "nationality": "United Kingdom",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 30.0,
+      "date": "2026-12-08",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "HV",
+        "fund_nationality": "Germany",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://the8088.com/story/uk-defence-ai-startup-arondite-raises-30m-series-a-led-by-hv-the-next-web-159461/"
+  },
+  {
+    "startup": {
+      "name": "Kora Security",
+      "nationality": "Israel",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 20.0,
+      "date": "2026-12-08",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Team8",
+        "fund_nationality": "Israel",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.unite.ai/kora-security-20-million-seed-defensive-ai/"
+  },
+  {
+    "startup": {
+      "name": "QIZ Security",
+      "nationality": "Israel",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Itan Barmes",
+      "founder_or_ceo_nationality": "Israel"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 19.0,
+      "date": "2026-12-08",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Team8",
+        "fund_nationality": "Israel",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://gazewire.com/technology-innovation/cybersecurity/qiz-security-secures-19m-series-a-to-scale-cryptography-management-platform"
+  },
+  {
+    "startup": {
+      "name": "Wield",
+      "nationality": "Australia",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Dave Burson",
+      "founder_or_ceo_nationality": "Australia"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 13.0,
+      "date": "2026-12-08",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Khosla Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://itbrief.com.au/story/wield-raises-aud-20-million-seed-round-led-by-khosla"
+  },
+  {
+    "startup": {
+      "name": "Electrogenos",
+      "nationality": "United Kingdom",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 7.3,
+      "date": "2026-12-08",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "The Grantham Trust",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://bytebrief.ai/article/c19fd615d9ec67b5353311c8c1029e555db7f927a96dd23b311d0740ded3ed11"
+  },
+  {
+    "startup": {
+      "name": "Sky Spy",
+      "nationality": "Estonia",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 6.7,
+      "date": "2026-12-08",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Tech Horizons",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://app.dealroom.co/news/note/estonian-sigint-startup-sky-spy-raises-6-7m-seed-for-drone-sensors"
+  },
+  {
+    "startup": {
+      "name": "General Inference",
+      "nationality": "Australia",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "James Dumay",
+      "founder_or_ceo_nationality": "Australia"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 4.94,
+      "date": "2026-12-08",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Blackbird",
+        "fund_nationality": "Australia",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://itbrief.com.au/story/general-inference-raises-aud-7-6-million-seed-round"
+  },
+  {
+    "startup": {
+      "name": "Blue Origin",
+      "nationality": "United States",
+      "sector": "SpaceTech / Aerospace",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Dave Limp",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 10000.0,
+      "date": "2026-12-07",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.businessinsider.com/jeff-bezos-blue-origin-raises-10-billion-elon-musk-spacex-2026-12"
+  },
+  {
+    "startup": {
       "name": "Antidote Health",
       "nationality": "Israel",
       "sector": "Healthcare / Biotech",
@@ -27,6 +313,84 @@
   },
   {
     "startup": {
+      "name": "DatologyAI",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 100.0,
+      "date": "2026-12-07",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/"
+  },
+  {
+    "startup": {
+      "name": "Viktor",
+      "nationality": "Poland",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Fryd Wiatrowski",
+      "founder_or_ceo_nationality": "Poland"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 100.0,
+      "date": "2026-12-07",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "DST Global",
+        "fund_nationality": "United Arab Emirates",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation"
+  },
+  {
+    "startup": {
+      "name": "Color",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Kevin Jiang",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 12.5,
+      "date": "2026-12-07",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.axios.com/pro/all-deals/2026/12/07/color-voice-ai-seed"
+  },
+  {
+    "startup": {
       "name": "Trackk",
       "nationality": "India",
       "sector": "FinTech / InsurTech",
@@ -50,6 +414,32 @@
       }
     ],
     "source_url": "https://entrackr.com/news/z47-leads-8-mn-series-a-round-in-investment-platformtrackk-12871924"
+  },
+  {
+    "startup": {
+      "name": "Nyon Connect",
+      "nationality": "United Kingdom",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Brendan Fatchett",
+      "founder_or_ceo_nationality": "United Kingdom"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 1.4,
+      "date": "2026-12-07",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Mercia Ventures",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/with-400-billion-spent-annually-on-public-procurement-nyon-connect-raises-e1-3-million-to-level-the-playing-field/"
   },
   {
     "startup": {
