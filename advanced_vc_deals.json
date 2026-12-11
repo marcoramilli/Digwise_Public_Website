@@ -1,6 +1,136 @@
 [
   {
     "startup": {
+      "name": "ZaiNar",
+      "nationality": "United States",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 190.0,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Steve Jurvetson",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
+  },
+  {
+    "startup": {
+      "name": "Enara Bio",
+      "nationality": "United Kingdom",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 117.0,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Novartis Venture Fund",
+        "fund_nationality": "Switzerland",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://api.finexus.net/api/news/events/b0258629-cb06-4a60-99f9-43a6c81a58fe/html"
+  },
+  {
+    "startup": {
+      "name": "Runlayer",
+      "nationality": "United States",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 90.0,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Iconiq",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.newsminimalist.com/articles/runlayer-raises-dollar90m-led-by-iconiq-with-nadella-and-suleyman-investing-2a064a59"
+  },
+  {
+    "startup": {
+      "name": "Obin",
+      "nationality": "United States",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Apoorv Saxena",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 28.0,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Peak XV Partners",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://thepaypers.com/payments/news/obin-raises-usd-28-mln-series-a-taking-total-funding-to-usd-35-mln"
+  },
+  {
+    "startup": {
+      "name": "Apptor AI",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Yoav Shpringer",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 7.0,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "PICO Venture Partners",
+        "fund_nationality": "Israel",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://bytebrief.ai/article/cf946dd46264dc742d631ba717e22f20140d35eb4942846099843952276ff859"
+  },
+  {
+    "startup": {
       "name": "Amca",
       "nationality": "United States",
       "sector": "SpaceTech / Aerospace",
@@ -24,6 +154,58 @@
       }
     ],
     "source_url": "https://aviationweek.com/aerospace/manufacturing-supply-chain/amca-raises-960m-address-supply-chain-bottlenecks"
+  },
+  {
+    "startup": {
+      "name": "Exa Labs",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series D",
+      "raised_amount_millions": 500.0,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Menlo Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://frnt.com/story/99883/ai-search-startup-exa-labs-secures-7-billion-valuation-in-500-million-funding-round"
+  },
+  {
+    "startup": {
+      "name": "Rogo",
+      "nationality": "United States",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Growth",
+      "raised_amount_millions": 400.0,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Bessemer Venture Partners",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
   },
   {
     "startup": {
@@ -79,6 +261,110 @@
   },
   {
     "startup": {
+      "name": "Brain Co.",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Dan Ashton",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 150.0,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Kleiner Perkins",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.finsmes.com/2026/12/brain-co-raises-150m-in-series-b-funding.html"
+  },
+  {
+    "startup": {
+      "name": "Auterion",
+      "nationality": "United States",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Lorenz Meier",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 150.0,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Valor Equity Partners",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://frnt.com/story/100168/auterion-secures-150-million-series-c-to-scale-defense-software-operations"
+  },
+  {
+    "startup": {
+      "name": "Conduct",
+      "nationality": "Germany",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Jan Philipp Haas",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 100.0,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Iconiq",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3419401/0/en/conduct-raises-100-million-at-a-1-35-billion-valuation.html"
+  },
+  {
+    "startup": {
+      "name": "Slip Robotics",
+      "nationality": "United States",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 60.0,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Event Horizon Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techstartups.com/2026/12/10/slip-robotics-raises-60m-in-series-c-to-automate-heavy-freight-movement-and-eliminate-forklifts/"
+  },
+  {
+    "startup": {
       "name": "Oolka",
       "nationality": "India",
       "sector": "FinTech / InsurTech",
@@ -128,6 +414,162 @@
       }
     ],
     "source_url": "https://www.coinfolytics.com/news/fig-founder-s-startup-hercules-raises-41m-to-bring-vibe-coding-to"
+  },
+  {
+    "startup": {
+      "name": "Nava",
+      "nationality": "Poland",
+      "sector": "PropTech / Real Estate",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Jakub Łabuń",
+      "founder_or_ceo_nationality": "Poland"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 37.8,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "EBRD Venture Capital",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/polands-nava-secures-over-e35-million-to-invest-in-local-property-managers-across-poland-and-cee/"
+  },
+  {
+    "startup": {
+      "name": "Zoomlogi",
+      "nationality": "United States",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 28.0,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Flare Capital Partners",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://beantownmv.com/zoomlogi-28-million-ai-critical-shipments/"
+  },
+  {
+    "startup": {
+      "name": "Hubber",
+      "nationality": "United Kingdom",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 20.0,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Energy Impact Partners",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.tokenpost.com/news/business/72628"
+  },
+  {
+    "startup": {
+      "name": "Beebop",
+      "nationality": "Belgium",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Jan-Willem Rombouts",
+      "founder_or_ceo_nationality": "Belgium"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 20.0,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Left Lane Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/antwerp-based-beebop-raises-e18-4-million-to-ease-power-grid-constraints-and-meet-ai-driven-energy-demand/"
+  },
+  {
+    "startup": {
+      "name": "Sunflower",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Bobby Goodlatte",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 4.2,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+  },
+  {
+    "startup": {
+      "name": "ZeroPact",
+      "nationality": "Portugal",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 0.65,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Caixa Capital",
+        "fund_nationality": "Portugal",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://portugalstartupnews.com/2026/12/10/zeropact-raises-e600k-to-expand-environmental-data-platform-across-europe/"
   },
   {
     "startup": {
@@ -518,6 +960,32 @@
       }
     ],
     "source_url": "https://theterminal.space/startups/curium-9m-seed-geo-2m-arr-general-catalyst-nexus"
+  },
+  {
+    "startup": {
+      "name": "MINML",
+      "nationality": "United Kingdom",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Oliver Crofts",
+      "founder_or_ceo_nationality": "United Kingdom"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 9.0,
+      "date": "2026-12-09",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Contrarian Ventures",
+        "fund_nationality": "Lithuania",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.thesaasnews.com/news/minml-raises-9m-seed/"
   },
   {
     "startup": {
@@ -11176,6 +11644,32 @@
       }
     ],
     "source_url": "https://www.finsmes.com/2026/10/dream-raises-17m-in-seed-funding.html"
+  },
+  {
+    "startup": {
+      "name": "World Mechanics",
+      "nationality": "United States",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 17.0,
+      "date": "2026-10-29",
+      "period": "2026-10"
+    },
+    "investors": [
+      {
+        "fund_name": "Andreessen Horowitz",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://fourweekmba.com/ai-a16z-leads-30m-pre-seed-for-world-mechanics-physical-ai/"
   },
   {
     "startup": {
