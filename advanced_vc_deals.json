@@ -1,6 +1,58 @@
 [
   {
     "startup": {
+      "name": "Poin2 Technology",
+      "nationality": "South Korea",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 142.0,
+      "date": "2026-12-12",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "NVIDIA",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.kspost.biz/en-us/articles/3438"
+  },
+  {
+    "startup": {
+      "name": "Karman Industries",
+      "nationality": "United States",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 320.0,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Interlagos",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+  },
+  {
+    "startup": {
       "name": "ZaiNar",
       "nationality": "United States",
       "sector": "DeepTech / Robotics",
@@ -79,6 +131,58 @@
   },
   {
     "startup": {
+      "name": "Priothera",
+      "nationality": "France",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Florent Gros",
+      "founder_or_ceo_nationality": "France"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 90.0,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Bioqube Ventures",
+        "fund_nationality": "Belgium",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/priothera-secures-e83-1-million-to-advance-leukaemia-treatment-amid-clinical-setbacks-in-the-sector/"
+  },
+  {
+    "startup": {
+      "name": "TBX",
+      "nationality": "India",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Vaibhav Tambe",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 30.0,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unbound",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://indianstartupnews.com/funding/corporate-banking-infrastructure-startup-tbx-raises-30-million-to-expand-into-middle-east-us-12898262"
+  },
+  {
+    "startup": {
       "name": "Obin",
       "nationality": "United States",
       "sector": "FinTech / InsurTech",
@@ -105,6 +209,32 @@
   },
   {
     "startup": {
+      "name": "Delightful AI",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 12.5,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Nava Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://ai.info/news/delightful-ai-seed-funding-simulated-research-labs"
+  },
+  {
+    "startup": {
       "name": "Apptor AI",
       "nationality": "United States",
       "sector": "SaaS / Enterprise Software",
@@ -128,6 +258,84 @@
       }
     ],
     "source_url": "https://bytebrief.ai/article/cf946dd46264dc742d631ba717e22f20140d35eb4942846099843952276ff859"
+  },
+  {
+    "startup": {
+      "name": "Manugy",
+      "nationality": "Germany",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 6.48,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "neoteq ventures",
+        "fund_nationality": "Germany",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://onebn.club/en/article/manugy-raises-6-million-to-scale-modular-battery-production"
+  },
+  {
+    "startup": {
+      "name": "Blynt",
+      "nationality": "France",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "David Leroy",
+      "founder_or_ceo_nationality": "France"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 6.0,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Daphni",
+        "fund_nationality": "France",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/blynt-raises-e5-54-million-with-backing-from-arthur-mensch-to-help-companies-build-their-own-voice-ai-models"
+  },
+  {
+    "startup": {
+      "name": "noew",
+      "nationality": "Netherlands",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Jesse Jansman",
+      "founder_or_ceo_nationality": "Netherlands"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 0.43,
+      "date": "2026-12-11",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/amsterdams-noew-raises-e400k-pre-seed-to-turn-wearable-data-into-personalised-supplement-advice/"
   },
   {
     "startup": {
@@ -469,6 +677,58 @@
   },
   {
     "startup": {
+      "name": "Prime Minute",
+      "nationality": "United States",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 24.5,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+  },
+  {
+    "startup": {
+      "name": "REMATIQ",
+      "nationality": "Germany",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "David Boutellier",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 23.0,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Acton Capital",
+        "fund_nationality": "Germany",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.thesaasnews.com/news/rematiq-raises-23m-series-a/"
+  },
+  {
+    "startup": {
       "name": "Hubber",
       "nationality": "United Kingdom",
       "sector": "Mobility / Logistics",
@@ -518,6 +778,32 @@
       }
     ],
     "source_url": "https://www.eu-startups.com/2026/12/antwerp-based-beebop-raises-e18-4-million-to-ease-power-grid-constraints-and-meet-ai-driven-energy-demand/"
+  },
+  {
+    "startup": {
+      "name": "Rive",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Arun Thiyagarajan",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 12.5,
+      "date": "2026-12-10",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Norwest",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.thesaasnews.com/news/rive-raises-12-5m-seed/"
   },
   {
     "startup": {
