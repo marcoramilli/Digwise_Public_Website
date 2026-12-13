@@ -885,6 +885,32 @@
   },
   {
     "startup": {
+      "name": "Kaon",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 265.0,
+      "date": "2026-12-09",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "a16z",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://fourweekmba.com/ai-kaon-emerges-with-265m-led-by-a16z-to-decode-brain-speech/"
+  },
+  {
+    "startup": {
       "name": "Mecka",
       "nationality": "United States",
       "sector": "DeepTech / Robotics",
