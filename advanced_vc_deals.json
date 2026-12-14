@@ -1,6 +1,58 @@
 [
   {
     "startup": {
+      "name": "Overland AI",
+      "nationality": "United States",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 360.0,
+      "date": "2026-12-13",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Benchmark",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://en.wowtale.net/2026/12/13/236387/"
+  },
+  {
+    "startup": {
+      "name": "New Lantern",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 4.1,
+      "date": "2026-12-13",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Valia Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://en.wowtale.net/2026/12/13/236385/"
+  },
+  {
+    "startup": {
       "name": "Poin2 Technology",
       "nationality": "South Korea",
       "sector": "DeepTech / Robotics",
