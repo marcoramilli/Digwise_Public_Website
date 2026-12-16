@@ -1,6 +1,526 @@
 [
   {
     "startup": {
+      "name": "Irregular",
+      "nationality": "Israel",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 200.0,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.calcalistech.com/ctechnews/article/peki3qp7w"
+  },
+  {
+    "startup": {
+      "name": "Goodfire",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 200.0,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q131:0-ai-safety-startup-goodfire-raises-200-million-at-2-1-billion-valuation-semafor/"
+  },
+  {
+    "startup": {
+      "name": "Calcore",
+      "nationality": "France",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Louis Lacaille",
+      "founder_or_ceo_nationality": "France"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 33.48,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Serena",
+        "fund_nationality": "France",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://startuprise.co.uk/calcore-raises-e31mn"
+  },
+  {
+    "startup": {
+      "name": "Sibill",
+      "nationality": "Italy",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 27.65,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "CDP Venture Capital SGR",
+        "fund_nationality": "Italy",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://pomegra.io/startups/sibill-raises-25-6m-series-b-for-ai-accounting-in-2026-2026-12-16"
+  },
+  {
+    "startup": {
+      "name": "assemblean",
+      "nationality": "Germany",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Alexander Pöhler",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 18.9,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "BMW i Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techfundingnews.com/assemblean-17-5m-series-a-bmw-i-ventures/"
+  },
+  {
+    "startup": {
+      "name": "Freebuff",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "James Grugett",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 15.0,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Standard Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.techflowpost.com/en-US/newsletter/149898/ai-freebuff-1500-a-55666fb14489f02a0216"
+  },
+  {
+    "startup": {
+      "name": "BYOHM",
+      "nationality": "United Kingdom",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 6.35,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "TSP Ventures",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.nationalworld.com/must-read/byohm-raises-ps5-million-in-series-a-funding-to-accelerate-commercialisation-9508217"
+  },
+  {
+    "startup": {
+      "name": "FaceSign",
+      "nationality": "Unknown",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Luke Abrams",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 3.7,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "FGV Capital",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://runtimewire.com/article/a-bank-plans-to-roll-out-facesign-s-ai-video-id-checks-as-the-startup-raises-3"
+  },
+  {
+    "startup": {
+      "name": "Amatica",
+      "nationality": "United Kingdom",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 3.7,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Mangrove",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://htworld.co.uk/news/ai/startup-raises-us3-7m-to-investigate-long-covid-and-me-cfs-fem26/"
+  },
+  {
+    "startup": {
+      "name": "Jumpad",
+      "nationality": "Brazil",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 2.6,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Citrino",
+        "fund_nationality": "Brazil",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://bytebrief.ai/article/3e2551effe9b5af6fd84ab06dfdee54819ed500c9aafe051d1fecb4b4ed66c22"
+  },
+  {
+    "startup": {
+      "name": "YLAB",
+      "nationality": "Germany",
+      "sector": "EdTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Philip Haverkamp",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 1.08,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "NRW.BANK",
+        "fund_nationality": "Germany",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.startbase.com/news/ylab-erhaelt-eine-million-euro-fuer-bildschirmfreien-ki-lernbegleiter"
+  },
+  {
+    "startup": {
+      "name": "Antares",
+      "nationality": "United States",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Jordan Bramble",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series D",
+      "raised_amount_millions": 465.0,
+      "date": "2026-12-15",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://khanlist.com/story/us-nuclear-firm-wins-new-backing-to-build-reactors-for-721217c8"
+  },
+  {
+    "startup": {
+      "name": "All Purpose",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Andrew Schoen",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 180.0,
+      "date": "2026-12-15",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "NEA",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://geekiki.com/blog/all-purpose-estreia-us-180-milhoes-equipes-agentes-ia-empresas-governos?lang=en"
+  },
+  {
+    "startup": {
+      "name": "Westmag",
+      "nationality": "United States",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 80.0,
+      "date": "2026-12-15",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Andreessen Horowitz",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/"
+  },
+  {
+    "startup": {
+      "name": "Aurascape",
+      "nationality": "United States",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Moinul Khan",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 55.0,
+      "date": "2026-12-15",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Seligman Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://beinsure.com/news/aurascape-raises-55mn-series-b/"
+  },
+  {
+    "startup": {
+      "name": "Perimeter Compute",
+      "nationality": "United States",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 41.0,
+      "date": "2026-12-15",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Prelude Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html"
+  },
+  {
+    "startup": {
+      "name": "Axis",
+      "nationality": "Egypt",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 34.5,
+      "date": "2026-12-15",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "European Bank for Reconstruction and Development",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://entarabi.com/en/2026/12/axis-raises-34-5-million-dollars-in-series-a-funding-round-led-by-ebrd/"
+  },
+  {
+    "startup": {
+      "name": "AI Clearing",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Michael Mazur",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 32.0,
+      "date": "2026-12-15",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Future Energy Ventures",
+        "fund_nationality": "Germany",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://dealroom.co/news/182006-ai-clearing-raises-32m-to-track-energy-construction-projects/"
+  },
+  {
+    "startup": {
+      "name": "Zinco",
+      "nationality": "Spain",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 25.14,
+      "date": "2026-12-15",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Left Lane Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/madrids-zinco-raises-e23-28-million-in-series-a-funding-to-expand-ai-powered-professional-services-for-european-smes/"
+  },
+  {
+    "startup": {
+      "name": "IonKraft",
+      "nationality": "Germany",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Montgomery Jaritz",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 9.72,
+      "date": "2026-12-15",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Planet A",
+        "fund_nationality": "Germany",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/aachens-ionkraft-raises-e9-million-in-series-a-funding-to-make-hard-to-recycle-plastic-packaging-recyclable/"
+  },
+  {
+    "startup": {
       "name": "Kara",
       "nationality": "United States",
       "sector": "DeepTech / Robotics",
@@ -50,6 +570,32 @@
       }
     ],
     "source_url": "https://www.business-standard.com/companies/start-ups/dessert-brand-creme-castle-raises-5-million-to-expand-beyond-north-india-126121401271_1.html"
+  },
+  {
+    "startup": {
+      "name": "Metari Technologies",
+      "nationality": "United Kingdom",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Alexander Wilson",
+      "founder_or_ceo_nationality": "United Kingdom"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 2.1,
+      "date": "2026-12-15",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Skybound Venture Capital",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/london-based-metari-technologies-raises-e1-9-million-to-tackle-global-e-waste"
   },
   {
     "startup": {
