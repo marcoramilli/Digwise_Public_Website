@@ -1,6 +1,110 @@
 [
   {
     "startup": {
+      "name": "Cyera",
+      "nationality": "Israel",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Yotam Segev",
+      "founder_or_ceo_nationality": "Israel"
+    },
+    "deal_details": {
+      "round_type": "Series D",
+      "raised_amount_millions": 1000.0,
+      "date": "2026-12-17",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Cyberstarts",
+        "fund_nationality": "Israel",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.calcalistech.com/ctechnews/article/r1uhtklzme"
+  },
+  {
+    "startup": {
+      "name": "Launchpoint",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 45.0,
+      "date": "2026-12-17",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Goodwater",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://lifestyle.capitolhilltimes.com/story/1072548/launchpoint-announces-45m-in-series-a-funding-co-led-by-goodwater-and-gv/"
+  },
+  {
+    "startup": {
+      "name": "Starlight",
+      "nationality": "United States",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Shreenath Regunathan",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 5.3,
+      "date": "2026-12-17",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Castle Creek Launchpad",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.globalstartupsinsights.com/funding/new-york/starlight-raises-5-3-million-in-seed-funding-led-by-castle-creek-launchpad/"
+  },
+  {
+    "startup": {
+      "name": "Ramp",
+      "nationality": "United States",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Eric Glyman",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 3000.0,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Coatue",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-16-2026/"
+  },
+  {
+    "startup": {
       "name": "Irregular",
       "nationality": "Israel",
       "sector": "Cybersecurity / Defense",
@@ -50,6 +154,58 @@
       }
     ],
     "source_url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q131:0-ai-safety-startup-goodfire-raises-200-million-at-2-1-billion-valuation-semafor/"
+  },
+  {
+    "startup": {
+      "name": "BEO",
+      "nationality": "Germany",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Jan Krüger",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 47.52,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "QED Investors",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/this-new-kind-of-power-company-raises-e44-million-to-cut-europes-industrial-power-bills"
+  },
+  {
+    "startup": {
+      "name": "Yonder",
+      "nationality": "United Kingdom",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Tim Chong",
+      "founder_or_ceo_nationality": "United Kingdom"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 37.0,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Northzone",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://tech.eu/2026/12/16/yonder-raises-50m-in-equity-and-debt-to-fuel-european-expansion/"
   },
   {
     "startup": {
@@ -105,6 +261,32 @@
   },
   {
     "startup": {
+      "name": "QphoX",
+      "nationality": "Netherlands",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 27.0,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Wind Capital",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/dutch-deeptech-startup-qphox-raises-e25-million-to-connect-the-quantum-computers-of-tomorrow"
+  },
+  {
+    "startup": {
       "name": "assemblean",
       "nationality": "Germany",
       "sector": "SaaS / Enterprise Software",
@@ -157,6 +339,58 @@
   },
   {
     "startup": {
+      "name": "GoDutch",
+      "nationality": "Netherlands",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Thomas Vles",
+      "founder_or_ceo_nationality": "Netherlands"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 12.96,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Luxembourg Finance House",
+        "fund_nationality": "Luxembourg",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/amsterdams-godutch-raises-over-e12-million-in-series-a-including-over-e5-million-crowdfunded-in-24-hours"
+  },
+  {
+    "startup": {
+      "name": "Lore Space",
+      "nationality": "France",
+      "sector": "SpaceTech / Aerospace",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 10.0,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/"
+  },
+  {
+    "startup": {
       "name": "BYOHM",
       "nationality": "United Kingdom",
       "sector": "ClimateTech / Energy",
@@ -180,6 +414,84 @@
       }
     ],
     "source_url": "https://www.nationalworld.com/must-read/byohm-raises-ps5-million-in-series-a-funding-to-accelerate-commercialisation-9508217"
+  },
+  {
+    "startup": {
+      "name": "Rapidflare",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Navanee Sundaramoorthy",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 5.7,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Mucker Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.thesaasnews.com/news/rapidflare-raises-5-7m-seed/"
+  },
+  {
+    "startup": {
+      "name": "Copley",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Lou Orfanos",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 5.0,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Flybridge",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://beantownmv.com/copley-raises-5-million-seed-demand-engineering/"
+  },
+  {
+    "startup": {
+      "name": "Dynolt",
+      "nationality": "India",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 5.0,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Transition VC",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://wellstrack.com/news/article/175996/dynolt-raises-5m-in-pre-series-a-led-by-transition-vc"
   },
   {
     "startup": {
@@ -232,6 +544,84 @@
       }
     ],
     "source_url": "https://htworld.co.uk/news/ai/startup-raises-us3-7m-to-investigate-long-covid-and-me-cfs-fem26/"
+  },
+  {
+    "startup": {
+      "name": "JJ&COMPANIES",
+      "nationality": "South Korea",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 3.5,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "EcoPro Partners",
+        "fund_nationality": "South Korea",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.businesswire.com/news/home/20261216474161/en/JJCOMPANIES-Raises-$3.5-Million-in-Series-A-Funding-to-Expand-U.S.-Maritime-Business"
+  },
+  {
+    "startup": {
+      "name": "Parachute",
+      "nationality": "Australia",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Ryan Zahrai",
+      "founder_or_ceo_nationality": "Australia"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 2.98,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Tidal Ventures",
+        "fund_nationality": "Australia",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.afr.com/street-talk/former-eucalyptus-exec-raises-seed-funding-for-legal-ai-start-up-20261216-p61n0d"
+  },
+  {
+    "startup": {
+      "name": "MemStera",
+      "nationality": "Netherlands",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 2.7,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Positron Ventures",
+        "fund_nationality": "Netherlands",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://ai.info/news/memstera-raises-2-5-million-photonic-ai-memory"
   },
   {
     "startup": {
