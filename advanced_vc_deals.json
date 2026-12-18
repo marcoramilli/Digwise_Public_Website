@@ -1,6 +1,188 @@
 [
   {
     "startup": {
+      "name": "LionsBot",
+      "nationality": "Singapore",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Dylan Ng",
+      "founder_or_ceo_nationality": "Singapore"
+    },
+    "deal_details": {
+      "round_type": "Growth",
+      "raised_amount_millions": 84.4,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Freudenberg Group",
+        "fund_nationality": "Germany",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push"
+  },
+  {
+    "startup": {
+      "name": "Vertical",
+      "nationality": "United Kingdom",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Peter Dolan",
+      "founder_or_ceo_nationality": "United Kingdom"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 15.0,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Founders Fund",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.unite.ai/ai-engineering-startup-vertical-secures-15m-in-seed-funding/"
+  },
+  {
+    "startup": {
+      "name": "Effective AI",
+      "nationality": "United States",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Abhay Mitra",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 10.0,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://app.dealroom.co/news/note/nirvana-co-founder-raises-10m-seed-for-insurer-ai-startup"
+  },
+  {
+    "startup": {
+      "name": "KIME",
+      "nationality": "Unknown",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 6.2,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.unite.ai/kime-raises-5-8m-seed-round-to-scale-ai-search-platform/"
+  },
+  {
+    "startup": {
+      "name": "Valency",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Joshua Bloom",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 6.2,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "The House Fund",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://domaingang.com/domain-news/valency-io-academic-publishing-startup-raises-6-2-million/"
+  },
+  {
+    "startup": {
+      "name": "Solid",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 6.0,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Glasswing Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://pulse2.com/solid-raises-6-million-seed-funding/"
+  },
+  {
+    "startup": {
+      "name": "ZFunds",
+      "nationality": "India",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 6.0,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Elevation Capital",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.tradingview.com/news/moodys:32a740b2c9fb1:0-zfunds-raises-rs-50-cr-in-series-a-round-led-by-elevation-capital/"
+  },
+  {
+    "startup": {
       "name": "Cyera",
       "nationality": "Israel",
       "sector": "Cybersecurity / Defense",
@@ -27,6 +209,58 @@
   },
   {
     "startup": {
+      "name": "Crux",
+      "nationality": "United States",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Alfred Johnson",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 100.0,
+      "date": "2026-12-17",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "G2 Venture Partners",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
+  },
+  {
+    "startup": {
+      "name": "Ellipsis Health",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 70.0,
+      "date": "2026-12-17",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/"
+  },
+  {
+    "startup": {
       "name": "Launchpoint",
       "nationality": "United States",
       "sector": "SaaS / Enterprise Software",
@@ -50,6 +284,110 @@
       }
     ],
     "source_url": "https://lifestyle.capitolhilltimes.com/story/1072548/launchpoint-announces-45m-in-series-a-funding-co-led-by-goodwater-and-gv/"
+  },
+  {
+    "startup": {
+      "name": "ORCA Computing",
+      "nationality": "United Kingdom",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 40.64,
+      "date": "2026-12-17",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Quantonation",
+        "fund_nationality": "France",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/"
+  },
+  {
+    "startup": {
+      "name": "Kira",
+      "nationality": "United States",
+      "sector": "EdTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Andrea Pasinetti",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 35.0,
+      "date": "2026-12-17",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "NEA",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://dailyaibrief.com/news/kira-35-million-series-b-ai-schools-1cRIgu3M"
+  },
+  {
+    "startup": {
+      "name": "SOLAR MATERIALS",
+      "nationality": "Germany",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Jan-Philipp Mai",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 27.0,
+      "date": "2026-12-17",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Crédit Mutuel Impact",
+        "fund_nationality": "France",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/recovering-99-of-solar-panel-materials-germanys-solar-materials-closes-e25-million-series-b/"
+  },
+  {
+    "startup": {
+      "name": "Sencure",
+      "nationality": "Netherlands",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Dick van Waes",
+      "founder_or_ceo_nationality": "Netherlands"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 9.18,
+      "date": "2026-12-17",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Waves Capital Partners",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/dutch-chipmaker-sencure-secures-e8-5-million-at-first-series-b-close-to-bring-biosensing-chips-to-market/"
   },
   {
     "startup": {
@@ -492,6 +830,32 @@
       }
     ],
     "source_url": "https://wellstrack.com/news/article/175996/dynolt-raises-5m-in-pre-series-a-led-by-transition-vc"
+  },
+  {
+    "startup": {
+      "name": "Kello",
+      "nationality": "Unknown",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 3.71,
+      "date": "2026-12-16",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Peak XV",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techrseries.com/recruitment-and-on-boarding/ai-recruiting-startup-kello-raises-3-71-million-seed-round/"
   },
   {
     "startup": {
