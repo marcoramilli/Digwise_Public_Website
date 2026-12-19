@@ -1,6 +1,110 @@
 [
   {
     "startup": {
+      "name": "1AU",
+      "nationality": "United States",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 105.0,
+      "date": "2026-12-19",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Bessemer Venture Partners",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://chipdispatch.com/articles/325-million-bets-chip-lasers-can-replace-fiber-in-de-weapons"
+  },
+  {
+    "startup": {
+      "name": "FirstClub",
+      "nationality": "India",
+      "sector": "Consumer / E-Commerce",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 55.0,
+      "date": "2026-12-19",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Peak XV",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.moneycontrol.com/news/business/funding/page-3/"
+  },
+  {
+    "startup": {
+      "name": "Savitar Enterprises",
+      "nationality": "India",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 45.0,
+      "date": "2026-12-19",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "RMB Capitalworks",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.unite.ai/savitar-enterprises-secures-45m-investment-to-scale-energy-and-utility-ai/"
+  },
+  {
+    "startup": {
+      "name": "SKAIY",
+      "nationality": "United Kingdom",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 3.05,
+      "date": "2026-12-19",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://happeningnow.news/s/uk-startup-raises-2-4-million-for-ai-powered-solar-b9c99e4f"
+  },
+  {
+    "startup": {
       "name": "LionsBot",
       "nationality": "Singapore",
       "sector": "DeepTech / Robotics",
@@ -24,6 +128,110 @@
       }
     ],
     "source_url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push"
+  },
+  {
+    "startup": {
+      "name": "enmacc",
+      "nationality": "Germany",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Jens Hartmann",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 81.0,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Sixth Street",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/munich-based-enmacc-secures-e75-million-to-accelerate-the-digitalisation-of-europes-energy-trading-markets"
+  },
+  {
+    "startup": {
+      "name": "Prozo",
+      "nationality": "India",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 39.6,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "L Catterton",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://indianretailer.com/news/funding-alert-prozo-attracts-rs-330-cr-series-c-funding-omnichannel-demand-grows"
+  },
+  {
+    "startup": {
+      "name": "Candela",
+      "nationality": "Sweden",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Sofia Graflund",
+      "founder_or_ceo_nationality": "Sweden"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 27.0,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "ReOcean Fund",
+        "fund_nationality": "Monaco",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/swedish-marine-technology-company-candela-secures-e25-million-to-tackle-urban-congestion/"
+  },
+  {
+    "startup": {
+      "name": "Sugar.fit",
+      "nationality": "India",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Madan Somasundaram",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 17.0,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Bertelsmann India Investments",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://india.entrepreneur.com/business-news/sugar-fit-raises-usd-17-mn-in-series-b-round"
   },
   {
     "startup": {
@@ -53,6 +261,58 @@
   },
   {
     "startup": {
+      "name": "Mentiora",
+      "nationality": "Netherlands",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 12.96,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "OneTarget",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://retailtechinnovationhub.com/home/2026/12/18/gina-tricot-ganni-co-founder-and-our-legacy-chair-sign-up-for-ecomid-seed-funding-round"
+  },
+  {
+    "startup": {
+      "name": "simpleclub",
+      "nationality": "Germany",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Nicolai Schork",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Growth",
+      "raised_amount_millions": 10.8,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Mayfair Equity Partners",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion"
+  },
+  {
+    "startup": {
       "name": "Effective AI",
       "nationality": "United States",
       "sector": "FinTech / InsurTech",
@@ -76,6 +336,32 @@
       }
     ],
     "source_url": "https://app.dealroom.co/news/note/nirvana-co-founder-raises-10m-seed-for-insurer-ai-startup"
+  },
+  {
+    "startup": {
+      "name": "Sablefell",
+      "nationality": "United Kingdom",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Daniel Pointon",
+      "founder_or_ceo_nationality": "United Kingdom"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 7.0,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Balderton",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/breaking-europes-dependence-on-us-cyber-technology-sablefell-secures-e6-5-million-for-sovereign-ai-defences/"
   },
   {
     "startup": {
@@ -180,6 +466,32 @@
       }
     ],
     "source_url": "https://www.tradingview.com/news/moodys:32a740b2c9fb1:0-zfunds-raises-rs-50-cr-in-series-a-round-led-by-elevation-capital/"
+  },
+  {
+    "startup": {
+      "name": "ScaleDown",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Neal Patel",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 5.0,
+      "date": "2026-12-18",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.alleywatch.com/2026/12/scaledown-ai-inference-cost-specialized-constrained-decoding-models-task-specific-infrastructure-optimization-neal-patel-soham-chatterjee/"
   },
   {
     "startup": {
