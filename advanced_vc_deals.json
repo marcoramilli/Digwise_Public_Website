@@ -1,6 +1,58 @@
 [
   {
     "startup": {
+      "name": "Physical Intelligence",
+      "nationality": "United States",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 1500.0,
+      "date": "2026-12-20",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://forbesmiddleeast.com/innovation/startups/robot-startup-physical-intelligence-raises-$15-billion-at-$206-billion-valuation"
+  },
+  {
+    "startup": {
+      "name": "Halter",
+      "nationality": "New Zealand",
+      "sector": "AgTech / FoodTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series D",
+      "raised_amount_millions": 385.0,
+      "date": "2026-12-19",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Blackbird",
+        "fund_nationality": "Australia",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.rswebsols.com/news/the-largest-startup-funding-rounds-of-2026/"
+  },
+  {
+    "startup": {
       "name": "1AU",
       "nationality": "United States",
       "sector": "Cybersecurity / Defense",
