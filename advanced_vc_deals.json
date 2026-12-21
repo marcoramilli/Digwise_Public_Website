@@ -1,6 +1,214 @@
 [
   {
     "startup": {
+      "name": "Catharos",
+      "nationality": "United States",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 68.0,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://esgnews.com/catharos-carbon-capture-68-million-flux-xii/"
+  },
+  {
+    "startup": {
+      "name": "Medintech",
+      "nationality": "South Korea",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 32.5,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Atinum Investment",
+        "fund_nationality": "South Korea",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://inforcapital.com/news/robotic-endoscope-maker-medintech-closes-438-billion-won-series-c/"
+  },
+  {
+    "startup": {
+      "name": "Medi Intech",
+      "nationality": "South Korea",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 32.45,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Atinum Investment",
+        "fund_nationality": "South Korea",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://en.sedaily.com/business/2026/12/21/medi-intech-raises-438-billion-won-in-series-c-for-robotic"
+  },
+  {
+    "startup": {
+      "name": "Aniai",
+      "nationality": "South Korea",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 15.0,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "DI Dongil",
+        "fund_nationality": "South Korea",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://en.wowtale.net/2026/12/21/236605/"
+  },
+  {
+    "startup": {
+      "name": "Bean",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 15.0,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Headline",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://medcitynews.com/2026/12/bean-secures-15m-to-scale-childhood-obesity-care/"
+  },
+  {
+    "startup": {
+      "name": "Moneymoon",
+      "nationality": "Saudi Arabia",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 6.0,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "SIB Capital",
+        "fund_nationality": "Saudi Arabia",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://sharikatmubasher.com/media-hub/news/21593818/moneymoon-raises-6mn-in-series-a-round?lang=en"
+  },
+  {
+    "startup": {
+      "name": "Farmevo",
+      "nationality": "United States",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Ali Fawad",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 4.0,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Gutter Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.dawn.com/news/2052735/seed-funding"
+  },
+  {
+    "startup": {
+      "name": "Epicure Robotics",
+      "nationality": "India",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Aditya Mehta",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 1.0,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Anicut Capital",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.newskart.com/epicure-robotics-raises-us1-million-to-scale-automated-smoothie-kiosks/"
+  },
+  {
+    "startup": {
       "name": "Physical Intelligence",
       "nationality": "United States",
       "sector": "DeepTech / Robotics",
@@ -24,6 +232,32 @@
       }
     ],
     "source_url": "https://forbesmiddleeast.com/innovation/startups/robot-startup-physical-intelligence-raises-$15-billion-at-$206-billion-valuation"
+  },
+  {
+    "startup": {
+      "name": "Zero Industries",
+      "nationality": "France",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 3.46,
+      "date": "2026-12-20",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.dronewatch.eu/french-startup-raises-3-2-million-for-gps-free-drone-navigation/"
   },
   {
     "startup": {
