@@ -1,6 +1,110 @@
 [
   {
     "startup": {
+      "name": "Motai",
+      "nationality": "Colombia",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 110.0,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.fintechfutures.com/venture-capital-funding/colombian-lendtech-motai-raises-110m-in-seed-funding"
+  },
+  {
+    "startup": {
+      "name": "Apkudo",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 105.0,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "MUFG",
+        "fund_nationality": "Japan",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://frnt.com/story/105798/apkudo-secures-105-million-to-scale-ai-driven-device-lifecycle-platform"
+  },
+  {
+    "startup": {
+      "name": "Freight Company",
+      "nationality": "United States",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Bill Driegert",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 20.0,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Eclipse",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://fourweekmba.com/ai-uber-freight-co-founders-startup-raises-20m-to-cut-brokers/"
+  },
+  {
+    "startup": {
+      "name": "Bairitone Health",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Meagan Pitcher",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 2.4,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.europesays.com/us/1270936/"
+  },
+  {
+    "startup": {
       "name": "Catharos",
       "nationality": "United States",
       "sector": "ClimateTech / Energy",
@@ -24,6 +128,32 @@
       }
     ],
     "source_url": "https://esgnews.com/catharos-carbon-capture-68-million-flux-xii/"
+  },
+  {
+    "startup": {
+      "name": "Dalpha",
+      "nationality": "South Korea",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 35.0,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "K2 Investment Partners",
+        "fund_nationality": "South Korea",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://bytebrief.ai/article/93792212f046dec3acdba5d19cfefa0f882659ef1a061f8d0d20195d7c6d590b"
   },
   {
     "startup": {
@@ -79,6 +209,84 @@
   },
   {
     "startup": {
+      "name": "Fonio",
+      "nationality": "Austria",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 30.0,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://pomegra.io/startups/fonio-series-a-nearly-30m-doubles-target-in-2026-2026-12-21"
+  },
+  {
+    "startup": {
+      "name": "Earendil",
+      "nationality": "Austria",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Colin Daymond Hanna",
+      "founder_or_ceo_nationality": "Austria"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 25.0,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Union Square Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.trendingtopics.eu/earendil-funding-25-million-dollars/"
+  },
+  {
+    "startup": {
+      "name": "Desert Ant Labs",
+      "nationality": "Netherlands",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Paul Veugen",
+      "founder_or_ceo_nationality": "Netherlands"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 22.68,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Plural",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/"
+  },
+  {
+    "startup": {
       "name": "Aniai",
       "nationality": "South Korea",
       "sector": "DeepTech / Robotics",
@@ -131,6 +339,32 @@
   },
   {
     "startup": {
+      "name": "Quantivly",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 7.5,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Health Enterprise Partners",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://newsagentdata.com/news/a/1452793870-quantivly-raises-7-5m-series-a-to-scale-its-radiology-ai"
+  },
+  {
+    "startup": {
       "name": "Moneymoon",
       "nationality": "Saudi Arabia",
       "sector": "FinTech / InsurTech",
@@ -157,6 +391,32 @@
   },
   {
     "startup": {
+      "name": "Loops Beauty",
+      "nationality": "United States",
+      "sector": "Consumer / E-Commerce",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Colin Peek",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 5.0,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Springdale Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-21-2026/"
+  },
+  {
+    "startup": {
       "name": "Farmevo",
       "nationality": "United States",
       "sector": "DeepTech / Robotics",
@@ -180,6 +440,58 @@
       }
     ],
     "source_url": "https://www.dawn.com/news/2052735/seed-funding"
+  },
+  {
+    "startup": {
+      "name": "Lymph Labs",
+      "nationality": "India",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 4.0,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "upGrad",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://aitoolly.com/ai-news/article/2026-12-22-indias-upgrad-invests-4-million-in-medical-ai-startup-lymph-labs-to-boost-healthcare-tech"
+  },
+  {
+    "startup": {
+      "name": "TekSiC",
+      "nationality": "Sweden",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Joachim Tollstoy",
+      "founder_or_ceo_nationality": "Sweden"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 1.06,
+      "date": "2026-12-21",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Industrifonden",
+        "fund_nationality": "Sweden",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://headstart.news/articles/e12caecdb383fb5c138fb99068a3679a"
   },
   {
     "startup": {
