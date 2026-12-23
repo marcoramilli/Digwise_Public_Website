@@ -1,6 +1,136 @@
 [
   {
     "startup": {
+      "name": "Petrichor",
+      "nationality": "Serbia",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Igor Radošević",
+      "founder_or_ceo_nationality": "Serbia"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 2.8,
+      "date": "2026-12-23",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "LAUNCHub Ventures",
+        "fund_nationality": "Bulgaria",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techfundingnews.com/petrichor-2-6m-pre-seed-launchub-day-one-capital-ai-gtm/"
+  },
+  {
+    "startup": {
+      "name": "Arul Health",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Eshan Vishwakarma",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 2.1,
+      "date": "2026-12-23",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Redesign Health",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/"
+  },
+  {
+    "startup": {
+      "name": "Mainrose",
+      "nationality": "India",
+      "sector": "Consumer / E-Commerce",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 1.8,
+      "date": "2026-12-23",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unilever Ventures",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.siliconindia.com/startup/startup-funding/mainrose-raises-rs-15-crore-in-seed-round-led-by-unilever-ventures-nwid-56097.html"
+  },
+  {
+    "startup": {
+      "name": "Quantum Systems",
+      "nationality": "Germany",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Sven Kruck",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Series D",
+      "raised_amount_millions": 11000.0,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Hedosophia",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/"
+  },
+  {
+    "startup": {
+      "name": "Terray Therapeutics",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 157.0,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Apandion",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://inforcapital.com/news/terray-raises-157m-series-c-led-by-apandion-with-nvidia-and-jane-street-for-agentic-ai-drug-discovery/"
+  },
+  {
+    "startup": {
       "name": "Motai",
       "nationality": "Colombia",
       "sector": "FinTech / InsurTech",
@@ -53,6 +183,58 @@
   },
   {
     "startup": {
+      "name": "Pickle",
+      "nationality": "South Korea",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 73.0,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Altos Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://en.wowtale.net/2026/12/22/236640/"
+  },
+  {
+    "startup": {
+      "name": "Traya",
+      "nationality": "India",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Saloni Anand",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 54.0,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Verlinvest",
+        "fund_nationality": "Belgium",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://businessreviewlive.com/traya-secures-rs-500-cr-to-expand-offline-presence/"
+  },
+  {
+    "startup": {
       "name": "Freight Company",
       "nationality": "United States",
       "sector": "Mobility / Logistics",
@@ -79,6 +261,58 @@
   },
   {
     "startup": {
+      "name": "CytaCoat",
+      "nationality": "Sweden",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Graeme Brookes",
+      "founder_or_ceo_nationality": "Sweden"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 6.73,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Segulah Medical",
+        "fund_nationality": "Sweden",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/"
+  },
+  {
+    "startup": {
+      "name": "OASYS NOW",
+      "nationality": "Netherlands",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Nima Salami",
+      "founder_or_ceo_nationality": "Netherlands"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 3.24,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Royalis Investments",
+        "fund_nationality": "Netherlands",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities"
+  },
+  {
+    "startup": {
       "name": "Bairitone Health",
       "nationality": "United States",
       "sector": "Healthcare / Biotech",
@@ -102,6 +336,58 @@
       }
     ],
     "source_url": "https://www.europesays.com/us/1270936/"
+  },
+  {
+    "startup": {
+      "name": "Kharesiya Brands",
+      "nationality": "India",
+      "sector": "Consumer / E-Commerce",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Shish Kharesiya",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 2.4,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://indianretailer.com/news/funding-alert-kharesiya-brands-secures-rs-20-cr-expand-consumer-brand-portfolio"
+  },
+  {
+    "startup": {
+      "name": "Neev Finance",
+      "nationality": "United States",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Nirav Kamdar",
+      "founder_or_ceo_nationality": "United States"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 2.0,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://techbytes.app/posts/seattle-startup-raises-2m-for-models-that-manage-stock-and/"
   },
   {
     "startup": {
