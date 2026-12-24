@@ -1,6 +1,318 @@
 [
   {
     "startup": {
+      "name": "Elephantech",
+      "nationality": "Japan",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 68.0,
+      "date": "2026-12-24",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "GLOBIS Capital Partners",
+        "fund_nationality": "Japan",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://ventureburn.com/elephantech-raises-68-million-to-power-next-gen-ai-servers/"
+  },
+  {
+    "startup": {
+      "name": "Bounce",
+      "nationality": "India",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Vivekananda Hallekere",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 27.0,
+      "date": "2026-12-24",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Sofina",
+        "fund_nationality": "Belgium",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://enablersinvestment.com/bounce-has-raised-usd-27-million-in-a-funding-round-led-by-sofina/"
+  },
+  {
+    "startup": {
+      "name": "AdOnMo",
+      "nationality": "India",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Sravanth Gajula",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 25.0,
+      "date": "2026-12-24",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Rigel Capital",
+        "fund_nationality": "Singapore",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://enablersinvestment.com/zouk-has-raised-inr-75-cr-in-a-series-c-round-led-by-tata-capital/"
+  },
+  {
+    "startup": {
+      "name": "Brico",
+      "nationality": "United States",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 13.5,
+      "date": "2026-12-24",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Flourish Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://thefinrate.com/brico-series-a-funding-regtech/"
+  },
+  {
+    "startup": {
+      "name": "Zouk",
+      "nationality": "India",
+      "sector": "Consumer / E-Commerce",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 8.97,
+      "date": "2026-12-24",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Tata Capital Growth Fund",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://economictimes.indiatimes.com/tech/funding"
+  },
+  {
+    "startup": {
+      "name": "Nanos",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 8.6,
+      "date": "2026-12-24",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Align Ventures",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.latimes.com/b2b/health-life-science/story/2026-12-24/nanos-seed-funding-pet-medicine"
+  },
+  {
+    "startup": {
+      "name": "Byzanlink",
+      "nationality": "United Arab Emirates",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Anbu Kanappan",
+      "founder_or_ceo_nationality": "United Arab Emirates"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 4.7,
+      "date": "2026-12-24",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "MH Ventures",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://certi.news/en/article/20726"
+  },
+  {
+    "startup": {
+      "name": "Amorphous",
+      "nationality": "Latvia",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 2.3,
+      "date": "2026-12-24",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Specialist VC",
+        "fund_nationality": "Estonia",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://balticnews.com/latvian-healthtech-amorphous-raises-2-3m-pre-seed-to-expand-ai-driven-clinical-analytics/"
+  },
+  {
+    "startup": {
+      "name": "Pragma",
+      "nationality": "Brazil",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Arthur Lawrence",
+      "founder_or_ceo_nationality": "Brazil"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 1.75,
+      "date": "2026-12-24",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Caravela Capital",
+        "fund_nationality": "Brazil",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.newsbreak.com/yourinfodaily-401270346/5087567743531-pragma-raises-1-75-million-seed-to-help-companies-make-better-decisions-with-ai"
+  },
+  {
+    "startup": {
+      "name": "Chituo Technology",
+      "nationality": "China",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 138.0,
+      "date": "2026-12-23",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "China Mobile Chain Leader Fund",
+        "fund_nationality": "China",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://phemex.com/news/article/chituo-technology-secures-over-rmb-1b-in-series-c-funding-backed-by-china-mobile-and-state-funds-107412"
+  },
+  {
+    "startup": {
+      "name": "Pulley",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 64.0,
+      "date": "2026-12-23",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Jump Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.constructiondive.com/news/6-contech-firms-raise-188-million-2026/886724/"
+  },
+  {
+    "startup": {
+      "name": "BionIT Labs",
+      "nationality": "Italy",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Giovanni Zappatore",
+      "founder_or_ceo_nationality": "Italy"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 7.24,
+      "date": "2026-12-23",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Eureka! Venture SGR",
+        "fund_nationality": "Italy",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/"
+  },
+  {
+    "startup": {
       "name": "Petrichor",
       "nationality": "Serbia",
       "sector": "SaaS / Enterprise Software",
@@ -76,6 +388,32 @@
       }
     ],
     "source_url": "https://www.siliconindia.com/startup/startup-funding/mainrose-raises-rs-15-crore-in-seed-round-led-by-unilever-ventures-nwid-56097.html"
+  },
+  {
+    "startup": {
+      "name": "PropsMadness",
+      "nationality": "Croatia",
+      "sector": "Consumer / E-Commerce",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Vedran Aračić",
+      "founder_or_ceo_nationality": "Croatia"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 1.62,
+      "date": "2026-12-23",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "South Central Ventures",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.trendingtopics.eu/propsmadness-seed-1-5-million-euros/"
   },
   {
     "startup": {
