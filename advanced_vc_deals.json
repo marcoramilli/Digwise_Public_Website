@@ -1,6 +1,84 @@
 [
   {
     "startup": {
+      "name": "Ben Cera",
+      "nationality": "France",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Ben Cera",
+      "founder_or_ceo_nationality": "France"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 30.0,
+      "date": "2026-12-25",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.inkl.com/news/french-entrepreneur-turns-0-into-25-million-ai-business-in-12-months-wins-75-000-paying-customers"
+  },
+  {
+    "startup": {
+      "name": "Blueskypress",
+      "nationality": "Pakistan",
+      "sector": "AgTech / FoodTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 4.0,
+      "date": "2026-12-25",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://pulseaugur.com/cluster/425606-farm-startup-raises-4m-for-physical-ai-decatron-ai-publishes-manifesto"
+  },
+  {
+    "startup": {
+      "name": "Lyyli AI",
+      "nationality": "Finland",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 0.17,
+      "date": "2026-12-25",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://arcticstartup.com/lyyli-ai-raises-e160k-pre-seed/"
+  },
+  {
+    "startup": {
       "name": "Elephantech",
       "nationality": "Japan",
       "sector": "DeepTech / Robotics",
