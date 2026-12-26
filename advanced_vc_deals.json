@@ -1,6 +1,58 @@
 [
   {
     "startup": {
+      "name": "Nocla",
+      "nationality": "Denmark",
+      "sector": "AgTech / FoodTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 1.08,
+      "date": "2026-12-26",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://arcticstartup.com/nocla-raises-e1-million/"
+  },
+  {
+    "startup": {
+      "name": "Plaud",
+      "nationality": "United States",
+      "sector": "Artificial Intelligence",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 73.0,
+      "date": "2026-12-25",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Vertex Ventures",
+        "fund_nationality": "Singapore",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://en.wowtale.net/2026/12/25/236669/"
+  },
+  {
+    "startup": {
       "name": "Ben Cera",
       "nationality": "France",
       "sector": "Artificial Intelligence",
