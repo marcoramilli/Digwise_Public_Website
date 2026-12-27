@@ -1,6 +1,32 @@
 [
   {
     "startup": {
+      "name": "Puchkaman Foods",
+      "nationality": "India",
+      "sector": "AgTech / FoodTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Sujoy Kumar Bose",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 0.22,
+      "date": "2026-12-27",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "BeyondSeed",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://trak.in/stories/puchkaman-raises-rs-1-85-crore-seed-funding-street-food-qsr/"
+  },
+  {
+    "startup": {
       "name": "Nocla",
       "nationality": "Denmark",
       "sector": "AgTech / FoodTech",
