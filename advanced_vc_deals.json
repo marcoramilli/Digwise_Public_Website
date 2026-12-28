@@ -1,6 +1,32 @@
 [
   {
     "startup": {
+      "name": "Auravoce",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 1.15,
+      "date": "2026-12-28",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Sequoia Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.openpr.com/news/4724679/auravoce-secures-1-15m-from-sequoia-capital-and-pillar-vc"
+  },
+  {
+    "startup": {
       "name": "Puchkaman Foods",
       "nationality": "India",
       "sector": "AgTech / FoodTech",
