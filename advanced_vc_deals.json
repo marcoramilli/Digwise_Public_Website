@@ -1,6 +1,136 @@
 [
   {
     "startup": {
+      "name": "Jiazhao",
+      "nationality": "China",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 44.9,
+      "date": "2026-12-29",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Chengdu Chantou",
+        "fund_nationality": "China",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://chipdispatch.com/articles/jiazhao-s-44-9m-series-c-targets-175-000-wafers-a-year-in-chengdu"
+  },
+  {
+    "startup": {
+      "name": "Aydi",
+      "nationality": "United Arab Emirates",
+      "sector": "AgTech / FoodTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Hassan Fayed",
+      "founder_or_ceo_nationality": "United Arab Emirates"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 7.5,
+      "date": "2026-12-29",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "COTU Ventures",
+        "fund_nationality": "United Arab Emirates",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://completeaitraining.com/news/uae-agritech-startup-aydi-raises-75-million-in-seed-funding/"
+  },
+  {
+    "startup": {
+      "name": "UNMANND",
+      "nationality": "India",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 5.0,
+      "date": "2026-12-29",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Accel",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-based-defence-tech-startup-unmannd-raises-5-million-4270569"
+  },
+  {
+    "startup": {
+      "name": "Uppercase",
+      "nationality": "India",
+      "sector": "Consumer / E-Commerce",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Arnob Kumar Mondal",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 3.49,
+      "date": "2026-12-29",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Equentis",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://scoopearth.com/uppercase-secures-29-06-crore-series-b-funding-from-equentis-india-accelerator-accel/"
+  },
+  {
+    "startup": {
+      "name": "Crowdster",
+      "nationality": "Sweden",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Thomas Rolin",
+      "founder_or_ceo_nationality": "Sweden"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 1.81,
+      "date": "2026-12-28",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe"
+  },
+  {
+    "startup": {
       "name": "Auravoce",
       "nationality": "United States",
       "sector": "SaaS / Enterprise Software",
@@ -24,6 +154,32 @@
       }
     ],
     "source_url": "https://www.openpr.com/news/4724679/auravoce-secures-1-15m-from-sequoia-capital-and-pillar-vc"
+  },
+  {
+    "startup": {
+      "name": "SomebodyMakeIt",
+      "nationality": "Norway",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Tonje Bratt\u0000s",
+      "founder_or_ceo_nationality": "Norway"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 0.62,
+      "date": "2026-12-28",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Innovation Norway",
+        "fund_nationality": "Norway",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/"
   },
   {
     "startup": {
@@ -908,6 +1064,32 @@
       }
     ],
     "source_url": "https://techbytes.app/posts/seattle-startup-raises-2m-for-models-that-manage-stock-and/"
+  },
+  {
+    "startup": {
+      "name": "Clixie AI",
+      "nationality": "United States",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 1.0,
+      "date": "2026-12-22",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://pomegra.io/startups/clixie-ai-raises-1m-seed-round-for-interactive-video-in-2026-2026-12-29"
   },
   {
     "startup": {
