@@ -1,6 +1,58 @@
 [
   {
     "startup": {
+      "name": "Algodin",
+      "nationality": "Denmark",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 1.84,
+      "date": "2026-12-30",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://arcticstartup.com/algodin-raises-e1-7m/"
+  },
+  {
+    "startup": {
+      "name": "Robbyant",
+      "nationality": "China",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 840.0,
+      "date": "2026-12-29",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Ant Group",
+        "fund_nationality": "China",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/"
+  },
+  {
+    "startup": {
       "name": "Jiazhao",
       "nationality": "China",
       "sector": "DeepTech / Robotics",
@@ -24,6 +76,32 @@
       }
     ],
     "source_url": "https://chipdispatch.com/articles/jiazhao-s-44-9m-series-c-targets-175-000-wafers-a-year-in-chengdu"
+  },
+  {
+    "startup": {
+      "name": "Transbnk",
+      "nationality": "India",
+      "sector": "FinTech / InsurTech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 30.0,
+      "date": "2026-12-29",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unbound",
+        "fund_nationality": "United Kingdom",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.scconline.com/blog/post/2026/12/29/shardul-amarchand-mangaldas-transbnk-usd-30-million-series-c-funding/"
   },
   {
     "startup": {
@@ -53,6 +131,32 @@
   },
   {
     "startup": {
+      "name": "Sourcerer",
+      "nationality": "United States",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 5.8,
+      "date": "2026-12-29",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "a16z speedrun",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.prnewswire.com/news-releases/sourcerer-raises-5-8m-seed-to-build-the-autonomous-supply-chain-302975566.html"
+  },
+  {
+    "startup": {
       "name": "UNMANND",
       "nationality": "India",
       "sector": "Cybersecurity / Defense",
@@ -79,6 +183,32 @@
   },
   {
     "startup": {
+      "name": "MotorK",
+      "nationality": "Italy",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Growth",
+      "raised_amount_millions": 4.99,
+      "date": "2026-12-29",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "European Investment Bank",
+        "fund_nationality": "Luxembourg",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/"
+  },
+  {
+    "startup": {
       "name": "Uppercase",
       "nationality": "India",
       "sector": "Consumer / E-Commerce",
@@ -102,6 +232,110 @@
       }
     ],
     "source_url": "https://scoopearth.com/uppercase-secures-29-06-crore-series-b-funding-from-equentis-india-accelerator-accel/"
+  },
+  {
+    "startup": {
+      "name": "Draftype",
+      "nationality": "Unknown",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 2.3,
+      "date": "2026-12-29",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://en.wowtale.net/2026/12/29/236738/"
+  },
+  {
+    "startup": {
+      "name": "Ray Systems",
+      "nationality": "United Kingdom",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 0.32,
+      "date": "2026-12-29",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Twelve Below",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/"
+  },
+  {
+    "startup": {
+      "name": "TheDex",
+      "nationality": "United States",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Growth",
+      "raised_amount_millions": 0.01,
+      "date": "2026-12-29",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Cresivus Investment LLC",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.prnewswire.com/news-releases/cresivus-investment-llc-invests-in-thedex-inc-a-silicon-valley-based-ai-native-security-platform-302975620.html"
+  },
+  {
+    "startup": {
+      "name": "KleeNest",
+      "nationality": "India",
+      "sector": "Consumer / E-Commerce",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Sumit Batra",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 2.4,
+      "date": "2026-12-28",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Sharrp Ventures",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://viestories.com/funding-alert/kleenest-raises-24-million-in-seed-funding-led-by-sharrp-ventures-to-scale-its-plant-based-homecare-business-12959028"
   },
   {
     "startup": {
