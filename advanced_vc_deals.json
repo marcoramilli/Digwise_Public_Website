@@ -1,6 +1,110 @@
 [
   {
     "startup": {
+      "name": "SuperDial",
+      "nationality": "United States",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 38.5,
+      "date": "2026-12-31",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://pomegra.io/startups/space-factory-raises-2-4m-for-re-entry-satellites-2026-12-31"
+  },
+  {
+    "startup": {
+      "name": "Rerun",
+      "nationality": "Sweden",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 36.0,
+      "date": "2026-12-31",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Spark Capital",
+        "fund_nationality": "United States",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.inferse.com/871053/rerun-raises-36m-robotics-data/"
+  },
+  {
+    "startup": {
+      "name": "NoxBastion",
+      "nationality": "Canada",
+      "sector": "Cybersecurity / Defense",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Seed",
+      "raised_amount_millions": 3.5,
+      "date": "2026-12-30",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Undisclosed",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/30/3428629/0/en/noxbastion-raises-us-3-5-million-in-seed-funding.html"
+  },
+  {
+    "startup": {
+      "name": "Space Factory",
+      "nationality": "Italy",
+      "sector": "SpaceTech / Aerospace",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Norberto Salza",
+      "founder_or_ceo_nationality": "Italy"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 2.59,
+      "date": "2026-12-30",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Graded Holding",
+        "fund_nationality": "Italy",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/italys-space-factory-raises-e2-4-million-to-develop-its-satellite-programme/"
+  },
+  {
+    "startup": {
       "name": "Algodin",
       "nationality": "Denmark",
       "sector": "ClimateTech / Energy",
@@ -24,6 +128,32 @@
       }
     ],
     "source_url": "https://arcticstartup.com/algodin-raises-e1-7m/"
+  },
+  {
+    "startup": {
+      "name": "Quantum Logic",
+      "nationality": "Netherlands",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Artem Nikitin",
+      "founder_or_ceo_nationality": "Netherlands"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 1.19,
+      "date": "2026-12-30",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Constructor Capital",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://evertiq.com/news/2026-12-30-quantum-logic-raises-11m-to-advance-quantum-computing"
   },
   {
     "startup": {
