@@ -1,6 +1,110 @@
 [
   {
     "startup": {
+      "name": "Drivers4Me",
+      "nationality": "India",
+      "sector": "Mobility / Logistics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Rajarshi Nag",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 2.0,
+      "date": "2027-01-01",
+      "period": "2027-01"
+    },
+    "investors": [
+      {
+        "fund_name": "IPV",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://bharatfast.com/english/start-up/funding/drivers4me-raises-2-million-pre-series/39633/"
+  },
+  {
+    "startup": {
+      "name": "Claro",
+      "nationality": "Saudi Arabia",
+      "sector": "Consumer / E-Commerce",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Mishari Al-Jamil",
+      "founder_or_ceo_nationality": "Saudi Arabia"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 1.5,
+      "date": "2027-01-01",
+      "period": "2027-01"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://sharikatmubasher.com/media-hub/news/21596017/saudi-claro-closes-15m-pre-seed-funding-round?lang=en"
+  },
+  {
+    "startup": {
+      "name": "Pudu",
+      "nationality": "China",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 150.0,
+      "date": "2026-12-31",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://en.wowtale.net/2026/12/31/236794/"
+  },
+  {
+    "startup": {
+      "name": "Manifold AI",
+      "nationality": "China",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Series A",
+      "raised_amount_millions": 45.0,
+      "date": "2026-12-31",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Unknown",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://ventureburn.com/manifold-ai-raises-45-million-to-build-robot-world-model-brains/"
+  },
+  {
+    "startup": {
       "name": "SuperDial",
       "nationality": "United States",
       "sector": "Healthcare / Biotech",
@@ -50,6 +154,136 @@
       }
     ],
     "source_url": "https://www.inferse.com/871053/rerun-raises-36m-robotics-data/"
+  },
+  {
+    "startup": {
+      "name": "Arenko",
+      "nationality": "United Kingdom",
+      "sector": "ClimateTech / Energy",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Unknown",
+      "founder_or_ceo_nationality": "Unknown"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 4.1,
+      "date": "2026-12-31",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Undisclosed",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://headstart.news/articles/ab1f5b8aed1de5d6c9e6f2480969785e"
+  },
+  {
+    "startup": {
+      "name": "Atomgrid",
+      "nationality": "India",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Siddharth Gupta",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 2.4,
+      "date": "2026-12-31",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Aavishkaar Capital",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.indianretailer.com/news/funding-alert-specialty-chemicals-startup-atomgrid-gets-rs-20-cr-aavishkaar-capital"
+  },
+  {
+    "startup": {
+      "name": "Vocals",
+      "nationality": "Spain",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Cai Felip",
+      "founder_or_ceo_nationality": "Spain"
+    },
+    "deal_details": {
+      "round_type": "Pre-Seed",
+      "raised_amount_millions": 1.4,
+      "date": "2026-12-31",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Abac Nest Ventures",
+        "fund_nationality": "Spain",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://headstart.news/articles/8b7576f97e799088164f1e806475f9c5"
+  },
+  {
+    "startup": {
+      "name": "intoDNA",
+      "nationality": "Poland",
+      "sector": "Healthcare / Biotech",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Magda Kordon-Kiszala",
+      "founder_or_ceo_nationality": "Poland"
+    },
+    "deal_details": {
+      "round_type": "Venture - Unknown",
+      "raised_amount_millions": 1.08,
+      "date": "2026-12-31",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Bitspiration VC",
+        "fund_nationality": "Poland",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology"
+  },
+  {
+    "startup": {
+      "name": "Neura Robotics",
+      "nationality": "Germany",
+      "sector": "DeepTech / Robotics",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "David Reger",
+      "founder_or_ceo_nationality": "Germany"
+    },
+    "deal_details": {
+      "round_type": "Series C",
+      "raised_amount_millions": 1400.0,
+      "date": "2026-12-30",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Undisclosed",
+        "fund_nationality": "Unknown",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://ai-brainer.com/news/neura-robotics-secures-billions-in-funding-for-physical-ai-2026-12-30"
   },
   {
     "startup": {
