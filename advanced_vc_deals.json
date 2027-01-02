@@ -157,6 +157,32 @@
   },
   {
     "startup": {
+      "name": "ProcMart",
+      "nationality": "India",
+      "sector": "SaaS / Enterprise Software",
+      "estimated_revenue_at_investment": "Unknown"
+    },
+    "leadership": {
+      "founder_or_ceo_name": "Anish Popli",
+      "founder_or_ceo_nationality": "India"
+    },
+    "deal_details": {
+      "round_type": "Series B",
+      "raised_amount_millions": 5.3,
+      "date": "2026-12-31",
+      "period": "2026-12"
+    },
+    "investors": [
+      {
+        "fund_name": "Fundamentum",
+        "fund_nationality": "India",
+        "fund_manager_involved": "Unknown"
+      }
+    ],
+    "source_url": "https://www.indianretailer.com/news/funding-alert-procmart-secures-rs-53-mn-funding-existing-investors"
+  },
+  {
+    "startup": {
       "name": "Arenko",
       "nationality": "United Kingdom",
       "sector": "ClimateTech / Energy",
